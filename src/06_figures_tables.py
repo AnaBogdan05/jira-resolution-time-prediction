@@ -82,13 +82,27 @@ plt.rcParams.update({
 
 
 # ------------------------------------------------------------------ io helpers
+def _with_thousands_separators(df):
+    """LaTeX copy of df in which integers of five or more digits get a comma (MDPI style: 38,314; 9780 unchanged)."""
+    out = df.copy()
+    for c in out.columns:
+        if pd.api.types.is_integer_dtype(out[c]) and (out[c].abs() >= 10_000).any():
+            out[c] = out[c].map(lambda v: f"{v:,}" if abs(v) >= 10_000 else str(v))
+    return out
+
+
 def save_table(df, name, caption, float_fmt="%.3f", index=False, column_format=None):
     """Writes CSV, a full LaTeX table (<name>.tex) and a bare tabular (<name>_tabular.tex) for the manuscript."""
     C.TABLES.mkdir(parents=True, exist_ok=True)
     df.to_csv(C.TABLES / f"{name}.csv", index=index)
+    if column_format is None:  # keep numeric columns right-aligned after thousands separators turn them into text
+        column_format = "".join("r" if pd.api.types.is_numeric_dtype(df[c]) else "l" for c in df.columns)
+        if index:
+            column_format = "l" + column_format
     kw = dict(index=index, float_format=float_fmt.__mod__, escape=True, column_format=column_format)
-    (C.TABLES / f"{name}.tex").write_text(df.to_latex(caption=caption, label=f"tab:{name}", **kw))
-    (C.TABLES / f"{name}_tabular.tex").write_text(df.to_latex(**kw))
+    tex = _with_thousands_separators(df)
+    (C.TABLES / f"{name}.tex").write_text(tex.to_latex(caption=caption, label=f"tab:{name}", **kw))
+    (C.TABLES / f"{name}_tabular.tex").write_text(tex.to_latex(**kw))
     print(f"  table {name}: {df.shape}")
 
 
@@ -550,7 +564,7 @@ def f1_pipeline():
                               ("Instance selection", "7 organizations\nApache: 34-project sample")]),
               ("Preparation", OCHRE, [("Creation-time values", "reconstructed from\nchange histories"),
                                       ("Filtering and splits", "365-day window\ntemporal 70/10/20 split")]),
-              ("Modelling", TERRA, [("Features", "metadata, TF-IDF,\nMiniLM embeddings"),
+              ("Modeling", TERRA, [("Features", "metadata, TF-IDF,\nMiniLM embeddings"),
                                     ("Classifiers", "LogReg, Random Forest,\nLightGBM (Optuna)")]),
               ("Analysis", PLUM, [("Evaluation", "within- vs cross-org,\nbootstrap CIs, paired tests"),
                                   ("Explainability", "SHAP, grouped\ntext features")])]
