@@ -1,0 +1,1786 @@
+scope,instance,featureset,scheme,class,feature,mean_abs_shap
+all,Qt,Meta,quartile,Immediate,priority_ord,0.0011517842794141297
+all,Qt,Meta,quartile,Fast,priority_ord,0.002049223369366999
+all,Qt,Meta,quartile,Normal,priority_ord,0.0018590594183921878
+all,Qt,Meta,quartile,Long,priority_ord,0.01028458081586223
+all,Qt,Meta,quartile,all (sum),priority_ord,0.015344647883035547
+all,Qt,Meta,quartile,Immediate,priority_unset,0.0
+all,Qt,Meta,quartile,Fast,priority_unset,0.0
+all,Qt,Meta,quartile,Normal,priority_unset,0.0
+all,Qt,Meta,quartile,Long,priority_unset,0.0007850722351954747
+all,Qt,Meta,quartile,all (sum),priority_unset,0.0007850722351954747
+all,Qt,Meta,quartile,Immediate,priority_is_default,0.0
+all,Qt,Meta,quartile,Fast,priority_is_default,0.0
+all,Qt,Meta,quartile,Normal,priority_is_default,0.0
+all,Qt,Meta,quartile,Long,priority_is_default,0.0
+all,Qt,Meta,quartile,all (sum),priority_is_default,0.0
+all,Qt,Meta,quartile,Immediate,n_components,0.0021159720015484634
+all,Qt,Meta,quartile,Fast,n_components,0.0
+all,Qt,Meta,quartile,Normal,n_components,0.003200347033600032
+all,Qt,Meta,quartile,Long,n_components,0.0005894630649158849
+all,Qt,Meta,quartile,all (sum),n_components,0.0059057821000643804
+all,Qt,Meta,quartile,Immediate,n_labels,0.0014385685883476058
+all,Qt,Meta,quartile,Fast,n_labels,0.00045638247453031085
+all,Qt,Meta,quartile,Normal,n_labels,0.0
+all,Qt,Meta,quartile,Long,n_labels,0.006984013430285684
+all,Qt,Meta,quartile,all (sum),n_labels,0.0088789644931636
+all,Qt,Meta,quartile,Immediate,n_affects_versions,0.020907001972323397
+all,Qt,Meta,quartile,Fast,n_affects_versions,0.02312951820919889
+all,Qt,Meta,quartile,Normal,n_affects_versions,0.007416675218936041
+all,Qt,Meta,quartile,Long,n_affects_versions,0.010043108639880768
+all,Qt,Meta,quartile,all (sum),n_affects_versions,0.061496304040339095
+all,Qt,Meta,quartile,Immediate,has_assignee,0.0012086694423014742
+all,Qt,Meta,quartile,Fast,has_assignee,0.0
+all,Qt,Meta,quartile,Normal,has_assignee,0.00041562486056868095
+all,Qt,Meta,quartile,Long,has_assignee,0.0
+all,Qt,Meta,quartile,all (sum),has_assignee,0.0016242943028701553
+all,Qt,Meta,quartile,Immediate,has_environment,0.0
+all,Qt,Meta,quartile,Fast,has_environment,0.00020698625226721023
+all,Qt,Meta,quartile,Normal,has_environment,0.0009726373540559352
+all,Qt,Meta,quartile,Long,has_environment,0.0
+all,Qt,Meta,quartile,all (sum),has_environment,0.0011796236063231454
+all,Qt,Meta,quartile,Immediate,len_summary,0.006920322614506995
+all,Qt,Meta,quartile,Fast,len_summary,0.00613017372817377
+all,Qt,Meta,quartile,Normal,len_summary,0.010235062267424742
+all,Qt,Meta,quartile,Long,len_summary,0.0016546783508442568
+all,Qt,Meta,quartile,all (sum),len_summary,0.024940236960949762
+all,Qt,Meta,quartile,Immediate,len_description,0.011941207302661214
+all,Qt,Meta,quartile,Fast,len_description,0.005468992307058813
+all,Qt,Meta,quartile,Normal,len_description,0.01229026047974139
+all,Qt,Meta,quartile,Long,len_description,0.0056541918902767475
+all,Qt,Meta,quartile,all (sum),len_description,0.035354651979738166
+all,Qt,Meta,quartile,Immediate,n_words_description,0.028704141342962314
+all,Qt,Meta,quartile,Fast,n_words_description,0.006117770300739947
+all,Qt,Meta,quartile,Normal,n_words_description,0.010575893996883584
+all,Qt,Meta,quartile,Long,n_words_description,0.018348125993341017
+all,Qt,Meta,quartile,all (sum),n_words_description,0.06374593163392686
+all,Qt,Meta,quartile,Immediate,has_code_block,0.0005234889904707116
+all,Qt,Meta,quartile,Fast,has_code_block,0.0004815926411096133
+all,Qt,Meta,quartile,Normal,has_code_block,0.0
+all,Qt,Meta,quartile,Long,has_code_block,0.004127794021026871
+all,Qt,Meta,quartile,all (sum),has_code_block,0.005132875652607196
+all,Qt,Meta,quartile,Immediate,n_urls,0.0008584162970949849
+all,Qt,Meta,quartile,Fast,n_urls,0.0
+all,Qt,Meta,quartile,Normal,n_urls,0.0007790120626403631
+all,Qt,Meta,quartile,Long,n_urls,0.0014258899717417984
+all,Qt,Meta,quartile,all (sum),n_urls,0.0030633183314771467
+all,Qt,Meta,quartile,Immediate,has_stacktrace,0.0
+all,Qt,Meta,quartile,Fast,has_stacktrace,0.0
+all,Qt,Meta,quartile,Normal,has_stacktrace,0.0
+all,Qt,Meta,quartile,Long,has_stacktrace,0.0
+all,Qt,Meta,quartile,all (sum),has_stacktrace,0.0
+all,Qt,Meta,quartile,Immediate,created_weekday,0.10394606765619982
+all,Qt,Meta,quartile,Fast,created_weekday,0.06176130459952809
+all,Qt,Meta,quartile,Normal,created_weekday,0.015209506469215213
+all,Qt,Meta,quartile,Long,created_weekday,0.0017982141144810134
+all,Qt,Meta,quartile,all (sum),created_weekday,0.1827150928394241
+all,Qt,Meta,quartile,Immediate,created_hour,0.006002496767259945
+all,Qt,Meta,quartile,Fast,created_hour,0.0061581059319725595
+all,Qt,Meta,quartile,Normal,created_hour,0.0029977698263195444
+all,Qt,Meta,quartile,Long,created_hour,0.004929114938021517
+all,Qt,Meta,quartile,all (sum),created_hour,0.020087487463573566
+all,Qt,Meta,quartile,Immediate,project_backlog,0.11274656006958869
+all,Qt,Meta,quartile,Fast,project_backlog,0.055211224316307296
+all,Qt,Meta,quartile,Normal,project_backlog,0.05460856383412614
+all,Qt,Meta,quartile,Long,project_backlog,0.08685390878869224
+all,Qt,Meta,quartile,all (sum),project_backlog,0.3094202570087144
+all,Qt,Meta,quartile,Immediate,project_created_30d,0.03198170566013288
+all,Qt,Meta,quartile,Fast,project_created_30d,0.020417652135312013
+all,Qt,Meta,quartile,Normal,project_created_30d,0.02153021621022378
+all,Qt,Meta,quartile,Long,project_created_30d,0.011542741922199442
+all,Qt,Meta,quartile,all (sum),project_created_30d,0.08547231592786811
+all,Qt,Meta,quartile,Immediate,project_prior_issues,0.016367098999887992
+all,Qt,Meta,quartile,Fast,project_prior_issues,0.007587555688627955
+all,Qt,Meta,quartile,Normal,project_prior_issues,0.015803690985536672
+all,Qt,Meta,quartile,Long,project_prior_issues,0.03906359013215776
+all,Qt,Meta,quartile,all (sum),project_prior_issues,0.07882193580621039
+all,Qt,Meta,quartile,Immediate,project_prior_resolved,0.019953767908757053
+all,Qt,Meta,quartile,Fast,project_prior_resolved,0.009588531390788024
+all,Qt,Meta,quartile,Normal,project_prior_resolved,0.01757203045112413
+all,Qt,Meta,quartile,Long,project_prior_resolved,0.03366013028649324
+all,Qt,Meta,quartile,all (sum),project_prior_resolved,0.08077446003716245
+all,Qt,Meta,quartile,Immediate,project_prior_mean_log_hours,0.040828557762043194
+all,Qt,Meta,quartile,Fast,project_prior_mean_log_hours,0.01921356732476628
+all,Qt,Meta,quartile,Normal,project_prior_mean_log_hours,0.028605059003605417
+all,Qt,Meta,quartile,Long,project_prior_mean_log_hours,0.18988784614007084
+all,Qt,Meta,quartile,all (sum),project_prior_mean_log_hours,0.27853503023048576
+all,Qt,Meta,quartile,Immediate,reporter_prior_issues,0.022149597948444687
+all,Qt,Meta,quartile,Fast,reporter_prior_issues,0.00979103823778265
+all,Qt,Meta,quartile,Normal,reporter_prior_issues,0.002781778062461507
+all,Qt,Meta,quartile,Long,reporter_prior_issues,0.021208286306041595
+all,Qt,Meta,quartile,all (sum),reporter_prior_issues,0.055930700554730435
+all,Qt,Meta,quartile,Immediate,reporter_prior_resolved,0.033471368030270475
+all,Qt,Meta,quartile,Fast,reporter_prior_resolved,0.03044611604292228
+all,Qt,Meta,quartile,Normal,reporter_prior_resolved,0.017746678802092335
+all,Qt,Meta,quartile,Long,reporter_prior_resolved,0.06806269281282883
+all,Qt,Meta,quartile,all (sum),reporter_prior_resolved,0.14972685568811392
+all,Qt,Meta,quartile,Immediate,reporter_prior_mean_log_hours,0.10584250980549981
+all,Qt,Meta,quartile,Fast,reporter_prior_mean_log_hours,0.03364656898866831
+all,Qt,Meta,quartile,Normal,reporter_prior_mean_log_hours,0.030495687540989372
+all,Qt,Meta,quartile,Long,reporter_prior_mean_log_hours,0.06423394181835274
+all,Qt,Meta,quartile,all (sum),reporter_prior_mean_log_hours,0.2342187081535102
+all,Qt,Meta,quartile,Immediate,type_code,0.09809755998746479
+all,Qt,Meta,quartile,Fast,type_code,0.053778436209910796
+all,Qt,Meta,quartile,Normal,type_code,0.07668305334153185
+all,Qt,Meta,quartile,Long,type_code,0.09775331112880072
+all,Qt,Meta,quartile,all (sum),type_code,0.32631236066770813
+all,Qt,Meta+Emb,quartile,Immediate,priority_ord,0.0
+all,Qt,Meta+Emb,quartile,Fast,priority_ord,0.0014557462055361811
+all,Qt,Meta+Emb,quartile,Normal,priority_ord,0.0009375828694417098
+all,Qt,Meta+Emb,quartile,Long,priority_ord,0.01316503243835092
+all,Qt,Meta+Emb,quartile,all (sum),priority_ord,0.01555836151332881
+all,Qt,Meta+Emb,quartile,Immediate,priority_unset,0.0
+all,Qt,Meta+Emb,quartile,Fast,priority_unset,0.0
+all,Qt,Meta+Emb,quartile,Normal,priority_unset,0.0
+all,Qt,Meta+Emb,quartile,Long,priority_unset,0.0
+all,Qt,Meta+Emb,quartile,all (sum),priority_unset,0.0
+all,Qt,Meta+Emb,quartile,Immediate,priority_is_default,0.0
+all,Qt,Meta+Emb,quartile,Fast,priority_is_default,0.0
+all,Qt,Meta+Emb,quartile,Normal,priority_is_default,0.0
+all,Qt,Meta+Emb,quartile,Long,priority_is_default,0.0
+all,Qt,Meta+Emb,quartile,all (sum),priority_is_default,0.0
+all,Qt,Meta+Emb,quartile,Immediate,n_components,0.005141160616346508
+all,Qt,Meta+Emb,quartile,Fast,n_components,0.0
+all,Qt,Meta+Emb,quartile,Normal,n_components,0.0
+all,Qt,Meta+Emb,quartile,Long,n_components,0.000708515022719232
+all,Qt,Meta+Emb,quartile,all (sum),n_components,0.00584967563906574
+all,Qt,Meta+Emb,quartile,Immediate,n_labels,0.002903852371727077
+all,Qt,Meta+Emb,quartile,Fast,n_labels,0.0
+all,Qt,Meta+Emb,quartile,Normal,n_labels,0.0
+all,Qt,Meta+Emb,quartile,Long,n_labels,0.006184181008486492
+all,Qt,Meta+Emb,quartile,all (sum),n_labels,0.00908803338021357
+all,Qt,Meta+Emb,quartile,Immediate,n_affects_versions,0.009223960399060873
+all,Qt,Meta+Emb,quartile,Fast,n_affects_versions,0.017216630351254217
+all,Qt,Meta+Emb,quartile,Normal,n_affects_versions,0.00825167488326481
+all,Qt,Meta+Emb,quartile,Long,n_affects_versions,0.004537433538926917
+all,Qt,Meta+Emb,quartile,all (sum),n_affects_versions,0.039229699172506814
+all,Qt,Meta+Emb,quartile,Immediate,has_assignee,0.005737003779862836
+all,Qt,Meta+Emb,quartile,Fast,has_assignee,0.0
+all,Qt,Meta+Emb,quartile,Normal,has_assignee,0.0
+all,Qt,Meta+Emb,quartile,Long,has_assignee,0.0
+all,Qt,Meta+Emb,quartile,all (sum),has_assignee,0.005737003779862836
+all,Qt,Meta+Emb,quartile,Immediate,has_environment,0.0
+all,Qt,Meta+Emb,quartile,Fast,has_environment,0.0
+all,Qt,Meta+Emb,quartile,Normal,has_environment,0.0
+all,Qt,Meta+Emb,quartile,Long,has_environment,0.0
+all,Qt,Meta+Emb,quartile,all (sum),has_environment,0.0
+all,Qt,Meta+Emb,quartile,Immediate,len_summary,0.001274464770450584
+all,Qt,Meta+Emb,quartile,Fast,len_summary,0.005453570640590373
+all,Qt,Meta+Emb,quartile,Normal,len_summary,0.002902417840109112
+all,Qt,Meta+Emb,quartile,Long,len_summary,0.0
+all,Qt,Meta+Emb,quartile,all (sum),len_summary,0.009630453251150068
+all,Qt,Meta+Emb,quartile,Immediate,len_description,0.01997602822112075
+all,Qt,Meta+Emb,quartile,Fast,len_description,0.001584995690456636
+all,Qt,Meta+Emb,quartile,Normal,len_description,0.0036255286702102014
+all,Qt,Meta+Emb,quartile,Long,len_description,0.004833139703714673
+all,Qt,Meta+Emb,quartile,all (sum),len_description,0.03001969228550226
+all,Qt,Meta+Emb,quartile,Immediate,n_words_description,0.02397694807062903
+all,Qt,Meta+Emb,quartile,Fast,n_words_description,0.0007860492676268142
+all,Qt,Meta+Emb,quartile,Normal,n_words_description,0.002530806140685172
+all,Qt,Meta+Emb,quartile,Long,n_words_description,0.013391286467689969
+all,Qt,Meta+Emb,quartile,all (sum),n_words_description,0.04068508994663098
+all,Qt,Meta+Emb,quartile,Immediate,has_code_block,0.0
+all,Qt,Meta+Emb,quartile,Fast,has_code_block,0.0
+all,Qt,Meta+Emb,quartile,Normal,has_code_block,0.0
+all,Qt,Meta+Emb,quartile,Long,has_code_block,0.0
+all,Qt,Meta+Emb,quartile,all (sum),has_code_block,0.0
+all,Qt,Meta+Emb,quartile,Immediate,n_urls,0.0
+all,Qt,Meta+Emb,quartile,Fast,n_urls,0.0
+all,Qt,Meta+Emb,quartile,Normal,n_urls,0.0
+all,Qt,Meta+Emb,quartile,Long,n_urls,0.0
+all,Qt,Meta+Emb,quartile,all (sum),n_urls,0.0
+all,Qt,Meta+Emb,quartile,Immediate,has_stacktrace,0.0
+all,Qt,Meta+Emb,quartile,Fast,has_stacktrace,0.0
+all,Qt,Meta+Emb,quartile,Normal,has_stacktrace,0.0
+all,Qt,Meta+Emb,quartile,Long,has_stacktrace,0.0
+all,Qt,Meta+Emb,quartile,all (sum),has_stacktrace,0.0
+all,Qt,Meta+Emb,quartile,Immediate,created_weekday,0.14492377726266373
+all,Qt,Meta+Emb,quartile,Fast,created_weekday,0.06597820515297774
+all,Qt,Meta+Emb,quartile,Normal,created_weekday,0.007378665293082541
+all,Qt,Meta+Emb,quartile,Long,created_weekday,0.0010983053346117703
+all,Qt,Meta+Emb,quartile,all (sum),created_weekday,0.21937895304333577
+all,Qt,Meta+Emb,quartile,Immediate,created_hour,0.006162521312410967
+all,Qt,Meta+Emb,quartile,Fast,created_hour,0.0016888705500377502
+all,Qt,Meta+Emb,quartile,Normal,created_hour,0.0004885909682830473
+all,Qt,Meta+Emb,quartile,Long,created_hour,0.0008180390259083834
+all,Qt,Meta+Emb,quartile,all (sum),created_hour,0.009158021856640148
+all,Qt,Meta+Emb,quartile,Immediate,project_backlog,0.10979755074966031
+all,Qt,Meta+Emb,quartile,Fast,project_backlog,0.01655475366041164
+all,Qt,Meta+Emb,quartile,Normal,project_backlog,0.04162741605143439
+all,Qt,Meta+Emb,quartile,Long,project_backlog,0.10075843798235867
+all,Qt,Meta+Emb,quartile,all (sum),project_backlog,0.268738158443865
+all,Qt,Meta+Emb,quartile,Immediate,project_created_30d,0.06106155676233208
+all,Qt,Meta+Emb,quartile,Fast,project_created_30d,0.012753000777556337
+all,Qt,Meta+Emb,quartile,Normal,project_created_30d,0.004641000614336003
+all,Qt,Meta+Emb,quartile,Long,project_created_30d,0.018320815191564567
+all,Qt,Meta+Emb,quartile,all (sum),project_created_30d,0.09677637334578898
+all,Qt,Meta+Emb,quartile,Immediate,project_prior_issues,0.020058638761525614
+all,Qt,Meta+Emb,quartile,Fast,project_prior_issues,0.005571069282931986
+all,Qt,Meta+Emb,quartile,Normal,project_prior_issues,0.00693428021888607
+all,Qt,Meta+Emb,quartile,Long,project_prior_issues,0.04298017485947065
+all,Qt,Meta+Emb,quartile,all (sum),project_prior_issues,0.07554416312281431
+all,Qt,Meta+Emb,quartile,Immediate,project_prior_resolved,0.01632705090214003
+all,Qt,Meta+Emb,quartile,Fast,project_prior_resolved,0.0074095061039154385
+all,Qt,Meta+Emb,quartile,Normal,project_prior_resolved,0.007069599671451891
+all,Qt,Meta+Emb,quartile,Long,project_prior_resolved,0.0776848991238182
+all,Qt,Meta+Emb,quartile,all (sum),project_prior_resolved,0.10849105580132555
+all,Qt,Meta+Emb,quartile,Immediate,project_prior_mean_log_hours,0.041826528730846725
+all,Qt,Meta+Emb,quartile,Fast,project_prior_mean_log_hours,0.019805515412243988
+all,Qt,Meta+Emb,quartile,Normal,project_prior_mean_log_hours,0.024783590481003565
+all,Qt,Meta+Emb,quartile,Long,project_prior_mean_log_hours,0.20641475188329964
+all,Qt,Meta+Emb,quartile,all (sum),project_prior_mean_log_hours,0.2928303865073939
+all,Qt,Meta+Emb,quartile,Immediate,reporter_prior_issues,0.011364870032276713
+all,Qt,Meta+Emb,quartile,Fast,reporter_prior_issues,0.0033263424600999394
+all,Qt,Meta+Emb,quartile,Normal,reporter_prior_issues,0.0021404545769274645
+all,Qt,Meta+Emb,quartile,Long,reporter_prior_issues,0.006888217075544388
+all,Qt,Meta+Emb,quartile,all (sum),reporter_prior_issues,0.023719884144848505
+all,Qt,Meta+Emb,quartile,Immediate,reporter_prior_resolved,0.044204829677221634
+all,Qt,Meta+Emb,quartile,Fast,reporter_prior_resolved,0.024216221648687874
+all,Qt,Meta+Emb,quartile,Normal,reporter_prior_resolved,0.00966119562538318
+all,Qt,Meta+Emb,quartile,Long,reporter_prior_resolved,0.04576375672940956
+all,Qt,Meta+Emb,quartile,all (sum),reporter_prior_resolved,0.12384600368070224
+all,Qt,Meta+Emb,quartile,Immediate,reporter_prior_mean_log_hours,0.13748048308714936
+all,Qt,Meta+Emb,quartile,Fast,reporter_prior_mean_log_hours,0.02200587375979313
+all,Qt,Meta+Emb,quartile,Normal,reporter_prior_mean_log_hours,0.03548331341808689
+all,Qt,Meta+Emb,quartile,Long,reporter_prior_mean_log_hours,0.08860139303652216
+all,Qt,Meta+Emb,quartile,all (sum),reporter_prior_mean_log_hours,0.2835710633015515
+all,Qt,Meta+Emb,quartile,Immediate,type_code,0.11738650914397669
+all,Qt,Meta+Emb,quartile,Fast,type_code,0.047674731038805214
+all,Qt,Meta+Emb,quartile,Normal,type_code,0.055538691043942566
+all,Qt,Meta+Emb,quartile,Long,type_code,0.10930773096412394
+all,Qt,Meta+Emb,quartile,all (sum),type_code,0.32990766219084844
+all,Qt,Meta+Emb,quartile,Immediate,text semantics,0.12040587498185563
+all,Qt,Meta+Emb,quartile,Fast,text semantics,0.10864556868872094
+all,Qt,Meta+Emb,quartile,Normal,text semantics,0.10086700662009139
+all,Qt,Meta+Emb,quartile,Long,text semantics,0.15137214380235856
+all,Qt,Meta+Emb,quartile,all (sum),text semantics,0.48129059409302655
+all,MongoDB,Meta,quartile,Immediate,priority_ord,0.034482957577403814
+all,MongoDB,Meta,quartile,Fast,priority_ord,0.013052100352121081
+all,MongoDB,Meta,quartile,Normal,priority_ord,0.01487677552021663
+all,MongoDB,Meta,quartile,Long,priority_ord,0.015444641672071494
+all,MongoDB,Meta,quartile,all (sum),priority_ord,0.07785647512181301
+all,MongoDB,Meta,quartile,Immediate,priority_unset,0.0012618700591144057
+all,MongoDB,Meta,quartile,Fast,priority_unset,0.003232591745924266
+all,MongoDB,Meta,quartile,Normal,priority_unset,0.0044382250175406006
+all,MongoDB,Meta,quartile,Long,priority_unset,0.004443916305254719
+all,MongoDB,Meta,quartile,all (sum),priority_unset,0.01337660312783399
+all,MongoDB,Meta,quartile,Immediate,priority_is_default,0.022318478059006445
+all,MongoDB,Meta,quartile,Fast,priority_is_default,0.004888344859599421
+all,MongoDB,Meta,quartile,Normal,priority_is_default,0.03256632094932048
+all,MongoDB,Meta,quartile,Long,priority_is_default,0.0043228111434527134
+all,MongoDB,Meta,quartile,all (sum),priority_is_default,0.06409595501137906
+all,MongoDB,Meta,quartile,Immediate,n_components,0.01937370808000073
+all,MongoDB,Meta,quartile,Fast,n_components,0.007903289405467235
+all,MongoDB,Meta,quartile,Normal,n_components,0.015441820533853897
+all,MongoDB,Meta,quartile,Long,n_components,0.007952382370886678
+all,MongoDB,Meta,quartile,all (sum),n_components,0.050671200390208546
+all,MongoDB,Meta,quartile,Immediate,n_labels,0.015698769976265403
+all,MongoDB,Meta,quartile,Fast,n_labels,0.005740030581775855
+all,MongoDB,Meta,quartile,Normal,n_labels,0.0024147358227024477
+all,MongoDB,Meta,quartile,Long,n_labels,0.008740489074368986
+all,MongoDB,Meta,quartile,all (sum),n_labels,0.032594025455112696
+all,MongoDB,Meta,quartile,Immediate,n_affects_versions,0.008279399230074796
+all,MongoDB,Meta,quartile,Fast,n_affects_versions,0.00965623985713858
+all,MongoDB,Meta,quartile,Normal,n_affects_versions,0.0030552460868506796
+all,MongoDB,Meta,quartile,Long,n_affects_versions,0.014851502009914381
+all,MongoDB,Meta,quartile,all (sum),n_affects_versions,0.03584238718397843
+all,MongoDB,Meta,quartile,Immediate,has_assignee,0.1432167861047877
+all,MongoDB,Meta,quartile,Fast,has_assignee,0.07090958754022773
+all,MongoDB,Meta,quartile,Normal,has_assignee,0.038978280662043306
+all,MongoDB,Meta,quartile,Long,has_assignee,0.1583106852492414
+all,MongoDB,Meta,quartile,all (sum),has_assignee,0.4114153395563001
+all,MongoDB,Meta,quartile,Immediate,has_environment,0.00525858842783993
+all,MongoDB,Meta,quartile,Fast,has_environment,0.001326573606926114
+all,MongoDB,Meta,quartile,Normal,has_environment,0.002470626939238928
+all,MongoDB,Meta,quartile,Long,has_environment,0.0024095882517166742
+all,MongoDB,Meta,quartile,all (sum),has_environment,0.011465377225721647
+all,MongoDB,Meta,quartile,Immediate,len_summary,0.021609634591976932
+all,MongoDB,Meta,quartile,Fast,len_summary,0.01954481463080874
+all,MongoDB,Meta,quartile,Normal,len_summary,0.03200670397760064
+all,MongoDB,Meta,quartile,Long,len_summary,0.026362880544807833
+all,MongoDB,Meta,quartile,all (sum),len_summary,0.09952403374519414
+all,MongoDB,Meta,quartile,Immediate,len_description,0.06916638076698177
+all,MongoDB,Meta,quartile,Fast,len_description,0.027424716305043468
+all,MongoDB,Meta,quartile,Normal,len_description,0.03083125173260217
+all,MongoDB,Meta,quartile,Long,len_description,0.044277402219181534
+all,MongoDB,Meta,quartile,all (sum),len_description,0.17169975102380894
+all,MongoDB,Meta,quartile,Immediate,n_words_description,0.11289057594890416
+all,MongoDB,Meta,quartile,Fast,n_words_description,0.023401407000251208
+all,MongoDB,Meta,quartile,Normal,n_words_description,0.036808889950236165
+all,MongoDB,Meta,quartile,Long,n_words_description,0.09039553586790292
+all,MongoDB,Meta,quartile,all (sum),n_words_description,0.2634964087672944
+all,MongoDB,Meta,quartile,Immediate,has_code_block,0.005856061360171337
+all,MongoDB,Meta,quartile,Fast,has_code_block,0.006606837080653316
+all,MongoDB,Meta,quartile,Normal,has_code_block,0.001881866631220222
+all,MongoDB,Meta,quartile,Long,has_code_block,0.012217154351809912
+all,MongoDB,Meta,quartile,all (sum),has_code_block,0.026561919423854788
+all,MongoDB,Meta,quartile,Immediate,n_urls,0.017436710391891003
+all,MongoDB,Meta,quartile,Fast,n_urls,0.005263806593580483
+all,MongoDB,Meta,quartile,Normal,n_urls,0.00572628466298536
+all,MongoDB,Meta,quartile,Long,n_urls,0.005068849563057571
+all,MongoDB,Meta,quartile,all (sum),n_urls,0.03349565121151442
+all,MongoDB,Meta,quartile,Immediate,has_stacktrace,0.0015865288212236976
+all,MongoDB,Meta,quartile,Fast,has_stacktrace,0.00017668426887889802
+all,MongoDB,Meta,quartile,Normal,has_stacktrace,0.000909589886542832
+all,MongoDB,Meta,quartile,Long,has_stacktrace,9.807285525594097e-05
+all,MongoDB,Meta,quartile,all (sum),has_stacktrace,0.0027708758319013684
+all,MongoDB,Meta,quartile,Immediate,created_weekday,0.1504267617998765
+all,MongoDB,Meta,quartile,Fast,created_weekday,0.14574065740286782
+all,MongoDB,Meta,quartile,Normal,created_weekday,0.013925161864807179
+all,MongoDB,Meta,quartile,Long,created_weekday,0.011358595183463552
+all,MongoDB,Meta,quartile,all (sum),created_weekday,0.32145117625101505
+all,MongoDB,Meta,quartile,Immediate,created_hour,0.06477639824281022
+all,MongoDB,Meta,quartile,Fast,created_hour,0.01878887349254387
+all,MongoDB,Meta,quartile,Normal,created_hour,0.03674660594441504
+all,MongoDB,Meta,quartile,Long,created_hour,0.018429280799340343
+all,MongoDB,Meta,quartile,all (sum),created_hour,0.13874115847910945
+all,MongoDB,Meta,quartile,Immediate,project_backlog,0.04633305135338601
+all,MongoDB,Meta,quartile,Fast,project_backlog,0.04653949790775743
+all,MongoDB,Meta,quartile,Normal,project_backlog,0.042125880212499814
+all,MongoDB,Meta,quartile,Long,project_backlog,0.046260596463043716
+all,MongoDB,Meta,quartile,all (sum),project_backlog,0.18125902593668697
+all,MongoDB,Meta,quartile,Immediate,project_created_30d,0.053914234888856764
+all,MongoDB,Meta,quartile,Fast,project_created_30d,0.046015494204724124
+all,MongoDB,Meta,quartile,Normal,project_created_30d,0.023258241274340976
+all,MongoDB,Meta,quartile,Long,project_created_30d,0.09445485511754377
+all,MongoDB,Meta,quartile,all (sum),project_created_30d,0.21764282548546565
+all,MongoDB,Meta,quartile,Immediate,project_prior_issues,0.05812381065534607
+all,MongoDB,Meta,quartile,Fast,project_prior_issues,0.0515047098587495
+all,MongoDB,Meta,quartile,Normal,project_prior_issues,0.06360680333600918
+all,MongoDB,Meta,quartile,Long,project_prior_issues,0.07062793623677698
+all,MongoDB,Meta,quartile,all (sum),project_prior_issues,0.24386326008688175
+all,MongoDB,Meta,quartile,Immediate,project_prior_resolved,0.07602360643103286
+all,MongoDB,Meta,quartile,Fast,project_prior_resolved,0.026924993965752875
+all,MongoDB,Meta,quartile,Normal,project_prior_resolved,0.0442283679535025
+all,MongoDB,Meta,quartile,Long,project_prior_resolved,0.07456507564309157
+all,MongoDB,Meta,quartile,all (sum),project_prior_resolved,0.22174204399337982
+all,MongoDB,Meta,quartile,Immediate,project_prior_mean_log_hours,0.037884704109467614
+all,MongoDB,Meta,quartile,Fast,project_prior_mean_log_hours,0.058475847069266326
+all,MongoDB,Meta,quartile,Normal,project_prior_mean_log_hours,0.039804087733833586
+all,MongoDB,Meta,quartile,Long,project_prior_mean_log_hours,0.08088125077089468
+all,MongoDB,Meta,quartile,all (sum),project_prior_mean_log_hours,0.21704588968346222
+all,MongoDB,Meta,quartile,Immediate,reporter_prior_issues,0.04666756353841354
+all,MongoDB,Meta,quartile,Fast,reporter_prior_issues,0.04960649703761987
+all,MongoDB,Meta,quartile,Normal,reporter_prior_issues,0.036688737241229015
+all,MongoDB,Meta,quartile,Long,reporter_prior_issues,0.08524904562809796
+all,MongoDB,Meta,quartile,all (sum),reporter_prior_issues,0.21821184344536038
+all,MongoDB,Meta,quartile,Immediate,reporter_prior_resolved,0.06528860460167334
+all,MongoDB,Meta,quartile,Fast,reporter_prior_resolved,0.03613188414080452
+all,MongoDB,Meta,quartile,Normal,reporter_prior_resolved,0.03618902131317992
+all,MongoDB,Meta,quartile,Long,reporter_prior_resolved,0.08042164754722775
+all,MongoDB,Meta,quartile,all (sum),reporter_prior_resolved,0.21803115760288552
+all,MongoDB,Meta,quartile,Immediate,reporter_prior_mean_log_hours,0.14259083612100948
+all,MongoDB,Meta,quartile,Fast,reporter_prior_mean_log_hours,0.05681647059780327
+all,MongoDB,Meta,quartile,Normal,reporter_prior_mean_log_hours,0.07297816215405369
+all,MongoDB,Meta,quartile,Long,reporter_prior_mean_log_hours,0.09953068349997743
+all,MongoDB,Meta,quartile,all (sum),reporter_prior_mean_log_hours,0.3719161523728438
+all,MongoDB,Meta,quartile,Immediate,type_code,0.26308035420227827
+all,MongoDB,Meta,quartile,Fast,type_code,0.06885143222376765
+all,MongoDB,Meta,quartile,Normal,type_code,0.12514646642451394
+all,MongoDB,Meta,quartile,Long,type_code,0.25073432562249154
+all,MongoDB,Meta,quartile,all (sum),type_code,0.7078125784730513
+all,MongoDB,Meta+Emb,quartile,Immediate,priority_ord,0.01949541033240376
+all,MongoDB,Meta+Emb,quartile,Fast,priority_ord,0.009466057649501865
+all,MongoDB,Meta+Emb,quartile,Normal,priority_ord,0.010113605995420107
+all,MongoDB,Meta+Emb,quartile,Long,priority_ord,0.011001007966283935
+all,MongoDB,Meta+Emb,quartile,all (sum),priority_ord,0.050076081943609664
+all,MongoDB,Meta+Emb,quartile,Immediate,priority_unset,0.0
+all,MongoDB,Meta+Emb,quartile,Fast,priority_unset,0.0027547126159658056
+all,MongoDB,Meta+Emb,quartile,Normal,priority_unset,0.00115518414087933
+all,MongoDB,Meta+Emb,quartile,Long,priority_unset,0.001446867652014608
+all,MongoDB,Meta+Emb,quartile,all (sum),priority_unset,0.005356764408859744
+all,MongoDB,Meta+Emb,quartile,Immediate,priority_is_default,0.022119119317809955
+all,MongoDB,Meta+Emb,quartile,Fast,priority_is_default,0.002548762454652633
+all,MongoDB,Meta+Emb,quartile,Normal,priority_is_default,0.0342081994318929
+all,MongoDB,Meta+Emb,quartile,Long,priority_is_default,0.0003479555017091036
+all,MongoDB,Meta+Emb,quartile,all (sum),priority_is_default,0.05922403670606459
+all,MongoDB,Meta+Emb,quartile,Immediate,n_components,0.004070313242975221
+all,MongoDB,Meta+Emb,quartile,Fast,n_components,0.004188619646711416
+all,MongoDB,Meta+Emb,quartile,Normal,n_components,0.0010732428836143506
+all,MongoDB,Meta+Emb,quartile,Long,n_components,0.001772132246209176
+all,MongoDB,Meta+Emb,quartile,all (sum),n_components,0.011104308019510163
+all,MongoDB,Meta+Emb,quartile,Immediate,n_labels,0.0028526914080123263
+all,MongoDB,Meta+Emb,quartile,Fast,n_labels,0.0005999153345243191
+all,MongoDB,Meta+Emb,quartile,Normal,n_labels,0.0011311625176888033
+all,MongoDB,Meta+Emb,quartile,Long,n_labels,0.00398094097363523
+all,MongoDB,Meta+Emb,quartile,all (sum),n_labels,0.008564710233860679
+all,MongoDB,Meta+Emb,quartile,Immediate,n_affects_versions,0.0
+all,MongoDB,Meta+Emb,quartile,Fast,n_affects_versions,0.0008842955493626564
+all,MongoDB,Meta+Emb,quartile,Normal,n_affects_versions,0.0
+all,MongoDB,Meta+Emb,quartile,Long,n_affects_versions,0.005096800275442489
+all,MongoDB,Meta+Emb,quartile,all (sum),n_affects_versions,0.005981095824805146
+all,MongoDB,Meta+Emb,quartile,Immediate,has_assignee,0.11978586007148291
+all,MongoDB,Meta+Emb,quartile,Fast,has_assignee,0.05612938139762084
+all,MongoDB,Meta+Emb,quartile,Normal,has_assignee,0.05360486487374159
+all,MongoDB,Meta+Emb,quartile,Long,has_assignee,0.19198233577135626
+all,MongoDB,Meta+Emb,quartile,all (sum),has_assignee,0.4215024421142016
+all,MongoDB,Meta+Emb,quartile,Immediate,has_environment,0.00044485958628012013
+all,MongoDB,Meta+Emb,quartile,Fast,has_environment,0.0
+all,MongoDB,Meta+Emb,quartile,Normal,has_environment,0.0
+all,MongoDB,Meta+Emb,quartile,Long,has_environment,0.000572201103547009
+all,MongoDB,Meta+Emb,quartile,all (sum),has_environment,0.0010170606898271292
+all,MongoDB,Meta+Emb,quartile,Immediate,len_summary,0.0031942602570206847
+all,MongoDB,Meta+Emb,quartile,Fast,len_summary,0.0026103764792187022
+all,MongoDB,Meta+Emb,quartile,Normal,len_summary,0.0036169883726265084
+all,MongoDB,Meta+Emb,quartile,Long,len_summary,0.010256548919124446
+all,MongoDB,Meta+Emb,quartile,all (sum),len_summary,0.01967817402799034
+all,MongoDB,Meta+Emb,quartile,Immediate,len_description,0.04853042926178367
+all,MongoDB,Meta+Emb,quartile,Fast,len_description,0.0034975721882048606
+all,MongoDB,Meta+Emb,quartile,Normal,len_description,0.022678189142213867
+all,MongoDB,Meta+Emb,quartile,Long,len_description,0.01752515795060417
+all,MongoDB,Meta+Emb,quartile,all (sum),len_description,0.09223134854280657
+all,MongoDB,Meta+Emb,quartile,Immediate,n_words_description,0.08531006996304435
+all,MongoDB,Meta+Emb,quartile,Fast,n_words_description,0.01349841138856701
+all,MongoDB,Meta+Emb,quartile,Normal,n_words_description,0.009981900936088983
+all,MongoDB,Meta+Emb,quartile,Long,n_words_description,0.03387909523246031
+all,MongoDB,Meta+Emb,quartile,all (sum),n_words_description,0.14266947752016068
+all,MongoDB,Meta+Emb,quartile,Immediate,has_code_block,0.005865371994965786
+all,MongoDB,Meta+Emb,quartile,Fast,has_code_block,0.0005521713264734619
+all,MongoDB,Meta+Emb,quartile,Normal,has_code_block,0.0002457363985918229
+all,MongoDB,Meta+Emb,quartile,Long,has_code_block,0.00014863746416808105
+all,MongoDB,Meta+Emb,quartile,all (sum),has_code_block,0.006811917184199151
+all,MongoDB,Meta+Emb,quartile,Immediate,n_urls,0.0
+all,MongoDB,Meta+Emb,quartile,Fast,n_urls,0.0012887713112199565
+all,MongoDB,Meta+Emb,quartile,Normal,n_urls,0.0
+all,MongoDB,Meta+Emb,quartile,Long,n_urls,0.0008716559984402332
+all,MongoDB,Meta+Emb,quartile,all (sum),n_urls,0.0021604273096601898
+all,MongoDB,Meta+Emb,quartile,Immediate,has_stacktrace,0.0
+all,MongoDB,Meta+Emb,quartile,Fast,has_stacktrace,0.0
+all,MongoDB,Meta+Emb,quartile,Normal,has_stacktrace,0.0
+all,MongoDB,Meta+Emb,quartile,Long,has_stacktrace,0.0
+all,MongoDB,Meta+Emb,quartile,all (sum),has_stacktrace,0.0
+all,MongoDB,Meta+Emb,quartile,Immediate,created_weekday,0.14529767862859339
+all,MongoDB,Meta+Emb,quartile,Fast,created_weekday,0.1375763519197706
+all,MongoDB,Meta+Emb,quartile,Normal,created_weekday,0.0023535074969585432
+all,MongoDB,Meta+Emb,quartile,Long,created_weekday,0.0005036739169688433
+all,MongoDB,Meta+Emb,quartile,all (sum),created_weekday,0.2857312119622914
+all,MongoDB,Meta+Emb,quartile,Immediate,created_hour,0.04932903555346023
+all,MongoDB,Meta+Emb,quartile,Fast,created_hour,0.004991232521747859
+all,MongoDB,Meta+Emb,quartile,Normal,created_hour,0.009433109759349937
+all,MongoDB,Meta+Emb,quartile,Long,created_hour,0.001061087246012215
+all,MongoDB,Meta+Emb,quartile,all (sum),created_hour,0.06481446508057023
+all,MongoDB,Meta+Emb,quartile,Immediate,project_backlog,0.032760645796965034
+all,MongoDB,Meta+Emb,quartile,Fast,project_backlog,0.01607305885004666
+all,MongoDB,Meta+Emb,quartile,Normal,project_backlog,0.03843158644416126
+all,MongoDB,Meta+Emb,quartile,Long,project_backlog,0.0671069135054129
+all,MongoDB,Meta+Emb,quartile,all (sum),project_backlog,0.15437220459658585
+all,MongoDB,Meta+Emb,quartile,Immediate,project_created_30d,0.025211794138800852
+all,MongoDB,Meta+Emb,quartile,Fast,project_created_30d,0.018270923233478124
+all,MongoDB,Meta+Emb,quartile,Normal,project_created_30d,0.00500054710762021
+all,MongoDB,Meta+Emb,quartile,Long,project_created_30d,0.09696307050987343
+all,MongoDB,Meta+Emb,quartile,all (sum),project_created_30d,0.1454463349897726
+all,MongoDB,Meta+Emb,quartile,Immediate,project_prior_issues,0.041782535530411564
+all,MongoDB,Meta+Emb,quartile,Fast,project_prior_issues,0.006937001751034015
+all,MongoDB,Meta+Emb,quartile,Normal,project_prior_issues,0.02984173593501892
+all,MongoDB,Meta+Emb,quartile,Long,project_prior_issues,0.03938655718262473
+all,MongoDB,Meta+Emb,quartile,all (sum),project_prior_issues,0.11794783039908924
+all,MongoDB,Meta+Emb,quartile,Immediate,project_prior_resolved,0.039182147289904226
+all,MongoDB,Meta+Emb,quartile,Fast,project_prior_resolved,0.019290419142113727
+all,MongoDB,Meta+Emb,quartile,Normal,project_prior_resolved,0.019815333999404158
+all,MongoDB,Meta+Emb,quartile,Long,project_prior_resolved,0.06550327373662743
+all,MongoDB,Meta+Emb,quartile,all (sum),project_prior_resolved,0.14379117416804954
+all,MongoDB,Meta+Emb,quartile,Immediate,project_prior_mean_log_hours,0.019677916709876182
+all,MongoDB,Meta+Emb,quartile,Fast,project_prior_mean_log_hours,0.06182499142927186
+all,MongoDB,Meta+Emb,quartile,Normal,project_prior_mean_log_hours,0.027826949279366096
+all,MongoDB,Meta+Emb,quartile,Long,project_prior_mean_log_hours,0.0684878089061284
+all,MongoDB,Meta+Emb,quartile,all (sum),project_prior_mean_log_hours,0.17781766632464255
+all,MongoDB,Meta+Emb,quartile,Immediate,reporter_prior_issues,0.01779472856372997
+all,MongoDB,Meta+Emb,quartile,Fast,reporter_prior_issues,0.006831001962414683
+all,MongoDB,Meta+Emb,quartile,Normal,reporter_prior_issues,0.007922361662877875
+all,MongoDB,Meta+Emb,quartile,Long,reporter_prior_issues,0.04198661279361311
+all,MongoDB,Meta+Emb,quartile,all (sum),reporter_prior_issues,0.07453470498263565
+all,MongoDB,Meta+Emb,quartile,Immediate,reporter_prior_resolved,0.059250248634443996
+all,MongoDB,Meta+Emb,quartile,Fast,reporter_prior_resolved,0.004248935964506303
+all,MongoDB,Meta+Emb,quartile,Normal,reporter_prior_resolved,0.02608413908334994
+all,MongoDB,Meta+Emb,quartile,Long,reporter_prior_resolved,0.05652245820661042
+all,MongoDB,Meta+Emb,quartile,all (sum),reporter_prior_resolved,0.14610578188891066
+all,MongoDB,Meta+Emb,quartile,Immediate,reporter_prior_mean_log_hours,0.13726187999478467
+all,MongoDB,Meta+Emb,quartile,Fast,reporter_prior_mean_log_hours,0.022370252972250745
+all,MongoDB,Meta+Emb,quartile,Normal,reporter_prior_mean_log_hours,0.06926954619639389
+all,MongoDB,Meta+Emb,quartile,Long,reporter_prior_mean_log_hours,0.12603228754831636
+all,MongoDB,Meta+Emb,quartile,all (sum),reporter_prior_mean_log_hours,0.3549339667117457
+all,MongoDB,Meta+Emb,quartile,Immediate,type_code,0.21779158454169809
+all,MongoDB,Meta+Emb,quartile,Fast,type_code,0.07332947110211667
+all,MongoDB,Meta+Emb,quartile,Normal,type_code,0.0781044048124202
+all,MongoDB,Meta+Emb,quartile,Long,type_code,0.20055740119674303
+all,MongoDB,Meta+Emb,quartile,all (sum),type_code,0.569782861652978
+all,MongoDB,Meta+Emb,quartile,Immediate,text semantics,0.24029100818277818
+all,MongoDB,Meta+Emb,quartile,Fast,text semantics,0.12193914893055081
+all,MongoDB,Meta+Emb,quartile,Normal,text semantics,0.14615402690781548
+all,MongoDB,Meta+Emb,quartile,Long,text semantics,0.18476101382692278
+all,MongoDB,Meta+Emb,quartile,all (sum),text semantics,0.6931451978480673
+all,Sakai,Meta,quartile,Immediate,priority_ord,0.02516994445310915
+all,Sakai,Meta,quartile,Fast,priority_ord,0.02421154051259828
+all,Sakai,Meta,quartile,Normal,priority_ord,0.029796266309881813
+all,Sakai,Meta,quartile,Long,priority_ord,0.023838194653980557
+all,Sakai,Meta,quartile,all (sum),priority_ord,0.10301594592956981
+all,Sakai,Meta,quartile,Immediate,priority_unset,0.0
+all,Sakai,Meta,quartile,Fast,priority_unset,0.0
+all,Sakai,Meta,quartile,Normal,priority_unset,0.0
+all,Sakai,Meta,quartile,Long,priority_unset,0.0
+all,Sakai,Meta,quartile,all (sum),priority_unset,0.0
+all,Sakai,Meta,quartile,Immediate,priority_is_default,0.0004847677967530844
+all,Sakai,Meta,quartile,Fast,priority_is_default,0.003296784329323651
+all,Sakai,Meta,quartile,Normal,priority_is_default,0.0029000909280655703
+all,Sakai,Meta,quartile,Long,priority_is_default,0.0014990900089806311
+all,Sakai,Meta,quartile,all (sum),priority_is_default,0.008180733063122936
+all,Sakai,Meta,quartile,Immediate,n_components,0.04075379643228406
+all,Sakai,Meta,quartile,Fast,n_components,0.009654901846458447
+all,Sakai,Meta,quartile,Normal,n_components,0.004478607924524276
+all,Sakai,Meta,quartile,Long,n_components,0.04532121532162584
+all,Sakai,Meta,quartile,all (sum),n_components,0.10020852152489262
+all,Sakai,Meta,quartile,Immediate,n_labels,0.0
+all,Sakai,Meta,quartile,Fast,n_labels,0.0
+all,Sakai,Meta,quartile,Normal,n_labels,0.0
+all,Sakai,Meta,quartile,Long,n_labels,0.0
+all,Sakai,Meta,quartile,all (sum),n_labels,0.0
+all,Sakai,Meta,quartile,Immediate,n_affects_versions,0.017548115539187104
+all,Sakai,Meta,quartile,Fast,n_affects_versions,0.03903187977812426
+all,Sakai,Meta,quartile,Normal,n_affects_versions,0.016773290148339233
+all,Sakai,Meta,quartile,Long,n_affects_versions,0.1638720238343837
+all,Sakai,Meta,quartile,all (sum),n_affects_versions,0.2372253093000343
+all,Sakai,Meta,quartile,Immediate,has_assignee,0.015862793293450837
+all,Sakai,Meta,quartile,Fast,has_assignee,0.0009980964635409608
+all,Sakai,Meta,quartile,Normal,has_assignee,0.004642409815770633
+all,Sakai,Meta,quartile,Long,has_assignee,0.006335970487600745
+all,Sakai,Meta,quartile,all (sum),has_assignee,0.027839270060363172
+all,Sakai,Meta,quartile,Immediate,has_environment,0.13706477656129543
+all,Sakai,Meta,quartile,Fast,has_environment,0.0032099071351729598
+all,Sakai,Meta,quartile,Normal,has_environment,0.026247076199996163
+all,Sakai,Meta,quartile,Long,has_environment,0.019757007653084028
+all,Sakai,Meta,quartile,all (sum),has_environment,0.18627876754954859
+all,Sakai,Meta,quartile,Immediate,len_summary,0.010328901043556767
+all,Sakai,Meta,quartile,Fast,len_summary,0.019507657813603883
+all,Sakai,Meta,quartile,Normal,len_summary,0.008791101033033634
+all,Sakai,Meta,quartile,Long,len_summary,0.017882396605355254
+all,Sakai,Meta,quartile,all (sum),len_summary,0.05651005649554954
+all,Sakai,Meta,quartile,Immediate,len_description,0.0873107845609773
+all,Sakai,Meta,quartile,Fast,len_description,0.02088802299336491
+all,Sakai,Meta,quartile,Normal,len_description,0.03708037442322522
+all,Sakai,Meta,quartile,Long,len_description,0.025357588588754094
+all,Sakai,Meta,quartile,all (sum),len_description,0.1706367705663215
+all,Sakai,Meta,quartile,Immediate,n_words_description,0.12160417277138513
+all,Sakai,Meta,quartile,Fast,n_words_description,0.031954926773116024
+all,Sakai,Meta,quartile,Normal,n_words_description,0.05768780464094773
+all,Sakai,Meta,quartile,Long,n_words_description,0.08250225086244443
+all,Sakai,Meta,quartile,all (sum),n_words_description,0.2937491550478933
+all,Sakai,Meta,quartile,Immediate,has_code_block,0.0
+all,Sakai,Meta,quartile,Fast,has_code_block,0.0
+all,Sakai,Meta,quartile,Normal,has_code_block,0.0
+all,Sakai,Meta,quartile,Long,has_code_block,0.0
+all,Sakai,Meta,quartile,all (sum),has_code_block,0.0
+all,Sakai,Meta,quartile,Immediate,n_urls,0.002215234610599189
+all,Sakai,Meta,quartile,Fast,n_urls,0.0009165677986459156
+all,Sakai,Meta,quartile,Normal,n_urls,0.000826206782528058
+all,Sakai,Meta,quartile,Long,n_urls,0.0013810833254163067
+all,Sakai,Meta,quartile,all (sum),n_urls,0.005339092517189469
+all,Sakai,Meta,quartile,Immediate,has_stacktrace,0.008331541388923534
+all,Sakai,Meta,quartile,Fast,has_stacktrace,0.0009232339201808052
+all,Sakai,Meta,quartile,Normal,has_stacktrace,0.004951691167011772
+all,Sakai,Meta,quartile,Long,has_stacktrace,0.0011859000607745691
+all,Sakai,Meta,quartile,all (sum),has_stacktrace,0.01539236653689068
+all,Sakai,Meta,quartile,Immediate,created_weekday,0.007516822830521043
+all,Sakai,Meta,quartile,Fast,created_weekday,0.02041277137888367
+all,Sakai,Meta,quartile,Normal,created_weekday,0.00949893804448085
+all,Sakai,Meta,quartile,Long,created_weekday,0.004951064972175748
+all,Sakai,Meta,quartile,all (sum),created_weekday,0.042379597226061314
+all,Sakai,Meta,quartile,Immediate,created_hour,0.028734815837963088
+all,Sakai,Meta,quartile,Fast,created_hour,0.023738484853220245
+all,Sakai,Meta,quartile,Normal,created_hour,0.013076238448016446
+all,Sakai,Meta,quartile,Long,created_hour,0.007687107061568819
+all,Sakai,Meta,quartile,all (sum),created_hour,0.0732366462007686
+all,Sakai,Meta,quartile,Immediate,project_backlog,0.041351530840033165
+all,Sakai,Meta,quartile,Fast,project_backlog,0.02718156164657398
+all,Sakai,Meta,quartile,Normal,project_backlog,0.06387217250398183
+all,Sakai,Meta,quartile,Long,project_backlog,0.034810733810993394
+all,Sakai,Meta,quartile,all (sum),project_backlog,0.16721599880158236
+all,Sakai,Meta,quartile,Immediate,project_created_30d,0.01606382785766341
+all,Sakai,Meta,quartile,Fast,project_created_30d,0.026751009122291676
+all,Sakai,Meta,quartile,Normal,project_created_30d,0.02005737258545349
+all,Sakai,Meta,quartile,Long,project_created_30d,0.014286128272476991
+all,Sakai,Meta,quartile,all (sum),project_created_30d,0.07715833783788557
+all,Sakai,Meta,quartile,Immediate,project_prior_issues,0.049289523156829274
+all,Sakai,Meta,quartile,Fast,project_prior_issues,0.05403765237321321
+all,Sakai,Meta,quartile,Normal,project_prior_issues,0.022870481947963872
+all,Sakai,Meta,quartile,Long,project_prior_issues,0.022115497398992167
+all,Sakai,Meta,quartile,all (sum),project_prior_issues,0.1483131548769985
+all,Sakai,Meta,quartile,Immediate,project_prior_resolved,0.06502587731182759
+all,Sakai,Meta,quartile,Fast,project_prior_resolved,0.014687945516214655
+all,Sakai,Meta,quartile,Normal,project_prior_resolved,0.024711630045210854
+all,Sakai,Meta,quartile,Long,project_prior_resolved,0.022957381648638465
+all,Sakai,Meta,quartile,all (sum),project_prior_resolved,0.12738283452189156
+all,Sakai,Meta,quartile,Immediate,project_prior_mean_log_hours,0.031938150886572605
+all,Sakai,Meta,quartile,Fast,project_prior_mean_log_hours,0.025356673100902786
+all,Sakai,Meta,quartile,Normal,project_prior_mean_log_hours,0.014651521716264047
+all,Sakai,Meta,quartile,Long,project_prior_mean_log_hours,0.03675550135708416
+all,Sakai,Meta,quartile,all (sum),project_prior_mean_log_hours,0.10870184706082359
+all,Sakai,Meta,quartile,Immediate,reporter_prior_issues,0.054879623278258606
+all,Sakai,Meta,quartile,Fast,reporter_prior_issues,0.03152226990176439
+all,Sakai,Meta,quartile,Normal,reporter_prior_issues,0.02899490190606085
+all,Sakai,Meta,quartile,Long,reporter_prior_issues,0.014993561644592228
+all,Sakai,Meta,quartile,all (sum),reporter_prior_issues,0.1303903567306761
+all,Sakai,Meta,quartile,Immediate,reporter_prior_resolved,0.1911547007259258
+all,Sakai,Meta,quartile,Fast,reporter_prior_resolved,0.017770177947347626
+all,Sakai,Meta,quartile,Normal,reporter_prior_resolved,0.07997876612409695
+all,Sakai,Meta,quartile,Long,reporter_prior_resolved,0.08420812123788525
+all,Sakai,Meta,quartile,all (sum),reporter_prior_resolved,0.3731117660352556
+all,Sakai,Meta,quartile,Immediate,reporter_prior_mean_log_hours,0.26859829966780935
+all,Sakai,Meta,quartile,Fast,reporter_prior_mean_log_hours,0.07047367646622879
+all,Sakai,Meta,quartile,Normal,reporter_prior_mean_log_hours,0.051850175204196124
+all,Sakai,Meta,quartile,Long,reporter_prior_mean_log_hours,0.13257427770679778
+all,Sakai,Meta,quartile,all (sum),reporter_prior_mean_log_hours,0.523496429045032
+all,Sakai,Meta,quartile,Immediate,type_code,0.07460493861052873
+all,Sakai,Meta,quartile,Fast,type_code,0.06869189867745443
+all,Sakai,Meta,quartile,Normal,type_code,0.02286312147927382
+all,Sakai,Meta,quartile,Long,type_code,0.09654714616723699
+all,Sakai,Meta,quartile,all (sum),type_code,0.26270710493449395
+all,Sakai,Meta+Emb,quartile,Immediate,priority_ord,0.007859688616823568
+all,Sakai,Meta+Emb,quartile,Fast,priority_ord,0.01589179781778767
+all,Sakai,Meta+Emb,quartile,Normal,priority_ord,0.009979450769836232
+all,Sakai,Meta+Emb,quartile,Long,priority_ord,0.012743259239514887
+all,Sakai,Meta+Emb,quartile,all (sum),priority_ord,0.046474196443962355
+all,Sakai,Meta+Emb,quartile,Immediate,priority_unset,0.0
+all,Sakai,Meta+Emb,quartile,Fast,priority_unset,0.0
+all,Sakai,Meta+Emb,quartile,Normal,priority_unset,0.0
+all,Sakai,Meta+Emb,quartile,Long,priority_unset,0.0
+all,Sakai,Meta+Emb,quartile,all (sum),priority_unset,0.0
+all,Sakai,Meta+Emb,quartile,Immediate,priority_is_default,0.0007240647760667323
+all,Sakai,Meta+Emb,quartile,Fast,priority_is_default,0.0005811818689494119
+all,Sakai,Meta+Emb,quartile,Normal,priority_is_default,0.0001725669292159115
+all,Sakai,Meta+Emb,quartile,Long,priority_is_default,0.00019516514750398027
+all,Sakai,Meta+Emb,quartile,all (sum),priority_is_default,0.001672978721736036
+all,Sakai,Meta+Emb,quartile,Immediate,n_components,0.010265541994930827
+all,Sakai,Meta+Emb,quartile,Fast,n_components,0.002461315396121277
+all,Sakai,Meta+Emb,quartile,Normal,n_components,0.0005433999489240695
+all,Sakai,Meta+Emb,quartile,Long,n_components,0.02553477515782149
+all,Sakai,Meta+Emb,quartile,all (sum),n_components,0.03880503249779767
+all,Sakai,Meta+Emb,quartile,Immediate,n_labels,0.0
+all,Sakai,Meta+Emb,quartile,Fast,n_labels,0.0
+all,Sakai,Meta+Emb,quartile,Normal,n_labels,0.0
+all,Sakai,Meta+Emb,quartile,Long,n_labels,0.0
+all,Sakai,Meta+Emb,quartile,all (sum),n_labels,0.0
+all,Sakai,Meta+Emb,quartile,Immediate,n_affects_versions,0.00327726594534875
+all,Sakai,Meta+Emb,quartile,Fast,n_affects_versions,0.027451344335099798
+all,Sakai,Meta+Emb,quartile,Normal,n_affects_versions,0.011779307029178862
+all,Sakai,Meta+Emb,quartile,Long,n_affects_versions,0.125596075505655
+all,Sakai,Meta+Emb,quartile,all (sum),n_affects_versions,0.1681039928152824
+all,Sakai,Meta+Emb,quartile,Immediate,has_assignee,0.0027734110176198677
+all,Sakai,Meta+Emb,quartile,Fast,has_assignee,0.00012386658367552638
+all,Sakai,Meta+Emb,quartile,Normal,has_assignee,0.000617940749253869
+all,Sakai,Meta+Emb,quartile,Long,has_assignee,0.0038020258672742885
+all,Sakai,Meta+Emb,quartile,all (sum),has_assignee,0.007317244217823551
+all,Sakai,Meta+Emb,quartile,Immediate,has_environment,0.10935678804348396
+all,Sakai,Meta+Emb,quartile,Fast,has_environment,0.0007918100296499801
+all,Sakai,Meta+Emb,quartile,Normal,has_environment,0.0129773998845262
+all,Sakai,Meta+Emb,quartile,Long,has_environment,0.006228666996032277
+all,Sakai,Meta+Emb,quartile,all (sum),has_environment,0.1293546649536924
+all,Sakai,Meta+Emb,quartile,Immediate,len_summary,0.002699285080280915
+all,Sakai,Meta+Emb,quartile,Fast,len_summary,0.004578759087345091
+all,Sakai,Meta+Emb,quartile,Normal,len_summary,0.002166448406168951
+all,Sakai,Meta+Emb,quartile,Long,len_summary,0.004439151865163092
+all,Sakai,Meta+Emb,quartile,all (sum),len_summary,0.013883644438958048
+all,Sakai,Meta+Emb,quartile,Immediate,len_description,0.052716005113036944
+all,Sakai,Meta+Emb,quartile,Fast,len_description,0.009502266813284073
+all,Sakai,Meta+Emb,quartile,Normal,len_description,0.021002138647854142
+all,Sakai,Meta+Emb,quartile,Long,len_description,0.014690790833668647
+all,Sakai,Meta+Emb,quartile,all (sum),len_description,0.0979112014078438
+all,Sakai,Meta+Emb,quartile,Immediate,n_words_description,0.1255249399917782
+all,Sakai,Meta+Emb,quartile,Fast,n_words_description,0.013303234524533988
+all,Sakai,Meta+Emb,quartile,Normal,n_words_description,0.024921639628780603
+all,Sakai,Meta+Emb,quartile,Long,n_words_description,0.04524792472512549
+all,Sakai,Meta+Emb,quartile,all (sum),n_words_description,0.20899773887021827
+all,Sakai,Meta+Emb,quartile,Immediate,has_code_block,0.0
+all,Sakai,Meta+Emb,quartile,Fast,has_code_block,0.0
+all,Sakai,Meta+Emb,quartile,Normal,has_code_block,0.0
+all,Sakai,Meta+Emb,quartile,Long,has_code_block,0.0
+all,Sakai,Meta+Emb,quartile,all (sum),has_code_block,0.0
+all,Sakai,Meta+Emb,quartile,Immediate,n_urls,0.0004347623282055176
+all,Sakai,Meta+Emb,quartile,Fast,n_urls,0.0
+all,Sakai,Meta+Emb,quartile,Normal,n_urls,0.00034852017368859135
+all,Sakai,Meta+Emb,quartile,Long,n_urls,0.0006039554679085663
+all,Sakai,Meta+Emb,quartile,all (sum),n_urls,0.0013872379698026752
+all,Sakai,Meta+Emb,quartile,Immediate,has_stacktrace,0.00016466037526341427
+all,Sakai,Meta+Emb,quartile,Fast,has_stacktrace,0.0
+all,Sakai,Meta+Emb,quartile,Normal,has_stacktrace,0.0
+all,Sakai,Meta+Emb,quartile,Long,has_stacktrace,2.839581676959914e-05
+all,Sakai,Meta+Emb,quartile,all (sum),has_stacktrace,0.0001930561920330134
+all,Sakai,Meta+Emb,quartile,Immediate,created_weekday,0.0010959600643185954
+all,Sakai,Meta+Emb,quartile,Fast,created_weekday,0.010743453772911292
+all,Sakai,Meta+Emb,quartile,Normal,created_weekday,0.000954965830201333
+all,Sakai,Meta+Emb,quartile,Long,created_weekday,0.0023231296034779644
+all,Sakai,Meta+Emb,quartile,all (sum),created_weekday,0.015117509270909185
+all,Sakai,Meta+Emb,quartile,Immediate,created_hour,0.007092139288600085
+all,Sakai,Meta+Emb,quartile,Fast,created_hour,0.004451359436830946
+all,Sakai,Meta+Emb,quartile,Normal,created_hour,0.005478648508086254
+all,Sakai,Meta+Emb,quartile,Long,created_hour,0.002187615165478241
+all,Sakai,Meta+Emb,quartile,all (sum),created_hour,0.019209762398995522
+all,Sakai,Meta+Emb,quartile,Immediate,project_backlog,0.023424555214432936
+all,Sakai,Meta+Emb,quartile,Fast,project_backlog,0.011572835834433654
+all,Sakai,Meta+Emb,quartile,Normal,project_backlog,0.05431612519430506
+all,Sakai,Meta+Emb,quartile,Long,project_backlog,0.014181366920658023
+all,Sakai,Meta+Emb,quartile,all (sum),project_backlog,0.10349488316382968
+all,Sakai,Meta+Emb,quartile,Immediate,project_created_30d,0.004439250257070938
+all,Sakai,Meta+Emb,quartile,Fast,project_created_30d,0.017656091204409117
+all,Sakai,Meta+Emb,quartile,Normal,project_created_30d,0.004233658380118659
+all,Sakai,Meta+Emb,quartile,Long,project_created_30d,0.0033765054444708045
+all,Sakai,Meta+Emb,quartile,all (sum),project_created_30d,0.02970550528606952
+all,Sakai,Meta+Emb,quartile,Immediate,project_prior_issues,0.03151247254978937
+all,Sakai,Meta+Emb,quartile,Fast,project_prior_issues,0.03506422239474665
+all,Sakai,Meta+Emb,quartile,Normal,project_prior_issues,0.04112563984171485
+all,Sakai,Meta+Emb,quartile,Long,project_prior_issues,0.019802564416837545
+all,Sakai,Meta+Emb,quartile,all (sum),project_prior_issues,0.12750489920308844
+all,Sakai,Meta+Emb,quartile,Immediate,project_prior_resolved,0.030920410144540642
+all,Sakai,Meta+Emb,quartile,Fast,project_prior_resolved,0.015488663166031055
+all,Sakai,Meta+Emb,quartile,Normal,project_prior_resolved,0.010177899220856353
+all,Sakai,Meta+Emb,quartile,Long,project_prior_resolved,0.019622517657242242
+all,Sakai,Meta+Emb,quartile,all (sum),project_prior_resolved,0.07620949018867029
+all,Sakai,Meta+Emb,quartile,Immediate,project_prior_mean_log_hours,0.007714540575656035
+all,Sakai,Meta+Emb,quartile,Fast,project_prior_mean_log_hours,0.004626237779069921
+all,Sakai,Meta+Emb,quartile,Normal,project_prior_mean_log_hours,0.010216075798076124
+all,Sakai,Meta+Emb,quartile,Long,project_prior_mean_log_hours,0.024637597619893387
+all,Sakai,Meta+Emb,quartile,all (sum),project_prior_mean_log_hours,0.04719445177269546
+all,Sakai,Meta+Emb,quartile,Immediate,reporter_prior_issues,0.047210844508356414
+all,Sakai,Meta+Emb,quartile,Fast,reporter_prior_issues,0.008952553871986993
+all,Sakai,Meta+Emb,quartile,Normal,reporter_prior_issues,0.016001016875617936
+all,Sakai,Meta+Emb,quartile,Long,reporter_prior_issues,0.008783646852147468
+all,Sakai,Meta+Emb,quartile,all (sum),reporter_prior_issues,0.08094806210810881
+all,Sakai,Meta+Emb,quartile,Immediate,reporter_prior_resolved,0.14935746928421761
+all,Sakai,Meta+Emb,quartile,Fast,reporter_prior_resolved,0.01236492994441397
+all,Sakai,Meta+Emb,quartile,Normal,reporter_prior_resolved,0.06322066688763685
+all,Sakai,Meta+Emb,quartile,Long,reporter_prior_resolved,0.05734817350546802
+all,Sakai,Meta+Emb,quartile,all (sum),reporter_prior_resolved,0.2822912396217364
+all,Sakai,Meta+Emb,quartile,Immediate,reporter_prior_mean_log_hours,0.2534994397202366
+all,Sakai,Meta+Emb,quartile,Fast,reporter_prior_mean_log_hours,0.03012780947190861
+all,Sakai,Meta+Emb,quartile,Normal,reporter_prior_mean_log_hours,0.06172375150933064
+all,Sakai,Meta+Emb,quartile,Long,reporter_prior_mean_log_hours,0.1107357299112384
+all,Sakai,Meta+Emb,quartile,all (sum),reporter_prior_mean_log_hours,0.4560867306127142
+all,Sakai,Meta+Emb,quartile,Immediate,type_code,0.012490795289945579
+all,Sakai,Meta+Emb,quartile,Fast,type_code,0.045720897582605995
+all,Sakai,Meta+Emb,quartile,Normal,type_code,0.0006276274177251736
+all,Sakai,Meta+Emb,quartile,Long,type_code,0.03876063759766077
+all,Sakai,Meta+Emb,quartile,all (sum),type_code,0.09759995788793752
+all,Sakai,Meta+Emb,quartile,Immediate,text semantics,0.1613529926522852
+all,Sakai,Meta+Emb,quartile,Fast,text semantics,0.1284211374714129
+all,Sakai,Meta+Emb,quartile,Normal,text semantics,0.12924157288613516
+all,Sakai,Meta+Emb,quartile,Long,text semantics,0.14005872229349287
+all,Sakai,Meta+Emb,quartile,all (sum),text semantics,0.5590744253033262
+all,Spring,Meta,quartile,Immediate,priority_ord,0.01401001488710998
+all,Spring,Meta,quartile,Fast,priority_ord,0.006515689933389001
+all,Spring,Meta,quartile,Normal,priority_ord,0.009583315229183572
+all,Spring,Meta,quartile,Long,priority_ord,0.009522785247089542
+all,Spring,Meta,quartile,all (sum),priority_ord,0.03963180529677209
+all,Spring,Meta,quartile,Immediate,priority_unset,0.00017236297284688908
+all,Spring,Meta,quartile,Fast,priority_unset,0.0001512595711279506
+all,Spring,Meta,quartile,Normal,priority_unset,0.0008464027325736751
+all,Spring,Meta,quartile,Long,priority_unset,9.874437787466075e-05
+all,Spring,Meta,quartile,all (sum),priority_unset,0.0012687696544231757
+all,Spring,Meta,quartile,Immediate,priority_is_default,0.008700916058926231
+all,Spring,Meta,quartile,Fast,priority_is_default,0.002538992451985154
+all,Spring,Meta,quartile,Normal,priority_is_default,0.008845022057731789
+all,Spring,Meta,quartile,Long,priority_is_default,0.008555196702600491
+all,Spring,Meta,quartile,all (sum),priority_is_default,0.028640127271243668
+all,Spring,Meta,quartile,Immediate,n_components,0.008564093111750474
+all,Spring,Meta,quartile,Fast,n_components,0.008033067327489549
+all,Spring,Meta,quartile,Normal,n_components,0.0111413143039065
+all,Spring,Meta,quartile,Long,n_components,0.011664570493897401
+all,Spring,Meta,quartile,all (sum),n_components,0.039403045237043924
+all,Spring,Meta,quartile,Immediate,n_labels,0.01375009695790074
+all,Spring,Meta,quartile,Fast,n_labels,0.009392203754272714
+all,Spring,Meta,quartile,Normal,n_labels,0.0018083787176706699
+all,Spring,Meta,quartile,Long,n_labels,0.009668098636139153
+all,Spring,Meta,quartile,all (sum),n_labels,0.03461877806598328
+all,Spring,Meta,quartile,Immediate,n_affects_versions,0.029640053560280134
+all,Spring,Meta,quartile,Fast,n_affects_versions,0.005467167783594339
+all,Spring,Meta,quartile,Normal,n_affects_versions,0.00492934935040309
+all,Spring,Meta,quartile,Long,n_affects_versions,0.014870387802264004
+all,Spring,Meta,quartile,all (sum),n_affects_versions,0.054906958496541564
+all,Spring,Meta,quartile,Immediate,has_assignee,0.0726591962410417
+all,Spring,Meta,quartile,Fast,has_assignee,0.00780330929761662
+all,Spring,Meta,quartile,Normal,has_assignee,0.008183143774840843
+all,Spring,Meta,quartile,Long,has_assignee,0.047678850752721734
+all,Spring,Meta,quartile,all (sum),has_assignee,0.1363245000662209
+all,Spring,Meta,quartile,Immediate,has_environment,0.00985426123944462
+all,Spring,Meta,quartile,Fast,has_environment,0.0013790323327934578
+all,Spring,Meta,quartile,Normal,has_environment,0.0007788462997520478
+all,Spring,Meta,quartile,Long,has_environment,0.003992905000343494
+all,Spring,Meta,quartile,all (sum),has_environment,0.016005044872333618
+all,Spring,Meta,quartile,Immediate,len_summary,0.021820758840493275
+all,Spring,Meta,quartile,Fast,len_summary,0.0200704306850829
+all,Spring,Meta,quartile,Normal,len_summary,0.020436451157816435
+all,Spring,Meta,quartile,Long,len_summary,0.015957337433780937
+all,Spring,Meta,quartile,all (sum),len_summary,0.07828497811717355
+all,Spring,Meta,quartile,Immediate,len_description,0.06471076090412729
+all,Spring,Meta,quartile,Fast,len_description,0.015382938198662427
+all,Spring,Meta,quartile,Normal,len_description,0.033406998290606144
+all,Spring,Meta,quartile,Long,len_description,0.04139595640098287
+all,Spring,Meta,quartile,all (sum),len_description,0.15489665379437872
+all,Spring,Meta,quartile,Immediate,n_words_description,0.1262628492371842
+all,Spring,Meta,quartile,Fast,n_words_description,0.01793338304928598
+all,Spring,Meta,quartile,Normal,n_words_description,0.0317556044724302
+all,Spring,Meta,quartile,Long,n_words_description,0.06593972714109983
+all,Spring,Meta,quartile,all (sum),n_words_description,0.24189156390000022
+all,Spring,Meta,quartile,Immediate,has_code_block,0.002047541256029936
+all,Spring,Meta,quartile,Fast,has_code_block,0.0026057051463351092
+all,Spring,Meta,quartile,Normal,has_code_block,0.0031023908832051817
+all,Spring,Meta,quartile,Long,has_code_block,0.0013969868026267765
+all,Spring,Meta,quartile,all (sum),has_code_block,0.009152624088197003
+all,Spring,Meta,quartile,Immediate,n_urls,0.007966291770852776
+all,Spring,Meta,quartile,Fast,n_urls,0.004447885819117996
+all,Spring,Meta,quartile,Normal,n_urls,0.0018315744121848547
+all,Spring,Meta,quartile,Long,n_urls,0.02317573957345458
+all,Spring,Meta,quartile,all (sum),n_urls,0.037421491575610207
+all,Spring,Meta,quartile,Immediate,has_stacktrace,0.0032931128962860245
+all,Spring,Meta,quartile,Fast,has_stacktrace,0.007897452449668302
+all,Spring,Meta,quartile,Normal,has_stacktrace,0.0005452549567811884
+all,Spring,Meta,quartile,Long,has_stacktrace,0.0035449435158377853
+all,Spring,Meta,quartile,all (sum),has_stacktrace,0.0152807638185733
+all,Spring,Meta,quartile,Immediate,created_weekday,0.014550559855111365
+all,Spring,Meta,quartile,Fast,created_weekday,0.020714769343403192
+all,Spring,Meta,quartile,Normal,created_weekday,0.008430997536079225
+all,Spring,Meta,quartile,Long,created_weekday,0.0075259362866724475
+all,Spring,Meta,quartile,all (sum),created_weekday,0.05122226302126623
+all,Spring,Meta,quartile,Immediate,created_hour,0.03592663553520235
+all,Spring,Meta,quartile,Fast,created_hour,0.043151040829174744
+all,Spring,Meta,quartile,Normal,created_hour,0.018835277175635847
+all,Spring,Meta,quartile,Long,created_hour,0.010717429642369854
+all,Spring,Meta,quartile,all (sum),created_hour,0.1086303831823828
+all,Spring,Meta,quartile,Immediate,project_backlog,0.05709455770489531
+all,Spring,Meta,quartile,Fast,project_backlog,0.05419462683104607
+all,Spring,Meta,quartile,Normal,project_backlog,0.03580892711026056
+all,Spring,Meta,quartile,Long,project_backlog,0.061651412914262696
+all,Spring,Meta,quartile,all (sum),project_backlog,0.20874952456046464
+all,Spring,Meta,quartile,Immediate,project_created_30d,0.0676827702030633
+all,Spring,Meta,quartile,Fast,project_created_30d,0.07033069876270842
+all,Spring,Meta,quartile,Normal,project_created_30d,0.023118119779218713
+all,Spring,Meta,quartile,Long,project_created_30d,0.1160999218990755
+all,Spring,Meta,quartile,all (sum),project_created_30d,0.2772315106440659
+all,Spring,Meta,quartile,Immediate,project_prior_issues,0.026273282001163044
+all,Spring,Meta,quartile,Fast,project_prior_issues,0.02151510040242599
+all,Spring,Meta,quartile,Normal,project_prior_issues,0.017269766883142565
+all,Spring,Meta,quartile,Long,project_prior_issues,0.04255893523098853
+all,Spring,Meta,quartile,all (sum),project_prior_issues,0.10761708451772012
+all,Spring,Meta,quartile,Immediate,project_prior_resolved,0.04188311578624538
+all,Spring,Meta,quartile,Fast,project_prior_resolved,0.04100692186001067
+all,Spring,Meta,quartile,Normal,project_prior_resolved,0.021911069688265776
+all,Spring,Meta,quartile,Long,project_prior_resolved,0.04882948820618797
+all,Spring,Meta,quartile,all (sum),project_prior_resolved,0.1536305955407098
+all,Spring,Meta,quartile,Immediate,project_prior_mean_log_hours,0.08084530866594021
+all,Spring,Meta,quartile,Fast,project_prior_mean_log_hours,0.04708562887674193
+all,Spring,Meta,quartile,Normal,project_prior_mean_log_hours,0.037040380951811266
+all,Spring,Meta,quartile,Long,project_prior_mean_log_hours,0.11588902511105155
+all,Spring,Meta,quartile,all (sum),project_prior_mean_log_hours,0.28086034360554496
+all,Spring,Meta,quartile,Immediate,reporter_prior_issues,0.061814238629816456
+all,Spring,Meta,quartile,Fast,reporter_prior_issues,0.029051424127968725
+all,Spring,Meta,quartile,Normal,reporter_prior_issues,0.027325074537683333
+all,Spring,Meta,quartile,Long,reporter_prior_issues,0.07192482534615324
+all,Spring,Meta,quartile,all (sum),reporter_prior_issues,0.19011556264162177
+all,Spring,Meta,quartile,Immediate,reporter_prior_resolved,0.1937054191127004
+all,Spring,Meta,quartile,Fast,reporter_prior_resolved,0.020316644455070497
+all,Spring,Meta,quartile,Normal,reporter_prior_resolved,0.03996042218640766
+all,Spring,Meta,quartile,Long,reporter_prior_resolved,0.16068692299573253
+all,Spring,Meta,quartile,all (sum),reporter_prior_resolved,0.4146694087499111
+all,Spring,Meta,quartile,Immediate,reporter_prior_mean_log_hours,0.13503287367001207
+all,Spring,Meta,quartile,Fast,reporter_prior_mean_log_hours,0.060790614740850096
+all,Spring,Meta,quartile,Normal,reporter_prior_mean_log_hours,0.060539280720238973
+all,Spring,Meta,quartile,Long,reporter_prior_mean_log_hours,0.07700988567835619
+all,Spring,Meta,quartile,all (sum),reporter_prior_mean_log_hours,0.3333726548094573
+all,Spring,Meta,quartile,Immediate,type_code,0.061230186570510235
+all,Spring,Meta,quartile,Fast,type_code,0.05499743868420958
+all,Spring,Meta,quartile,Normal,type_code,0.019075503608512227
+all,Spring,Meta,quartile,Long,type_code,0.12671236328834093
+all,Spring,Meta,quartile,all (sum),type_code,0.26201549215157294
+all,Spring,Meta+Emb,quartile,Immediate,priority_ord,0.018189708653343982
+all,Spring,Meta+Emb,quartile,Fast,priority_ord,0.0006008912819732558
+all,Spring,Meta+Emb,quartile,Normal,priority_ord,0.0028816058644372533
+all,Spring,Meta+Emb,quartile,Long,priority_ord,0.0032403131989755907
+all,Spring,Meta+Emb,quartile,all (sum),priority_ord,0.024912518998730083
+all,Spring,Meta+Emb,quartile,Immediate,priority_unset,0.0
+all,Spring,Meta+Emb,quartile,Fast,priority_unset,0.0
+all,Spring,Meta+Emb,quartile,Normal,priority_unset,0.0
+all,Spring,Meta+Emb,quartile,Long,priority_unset,0.0
+all,Spring,Meta+Emb,quartile,all (sum),priority_unset,0.0
+all,Spring,Meta+Emb,quartile,Immediate,priority_is_default,9.244345235507764e-05
+all,Spring,Meta+Emb,quartile,Fast,priority_is_default,0.00014561518018616957
+all,Spring,Meta+Emb,quartile,Normal,priority_is_default,0.0
+all,Spring,Meta+Emb,quartile,Long,priority_is_default,0.000592335102091807
+all,Spring,Meta+Emb,quartile,all (sum),priority_is_default,0.0008303937346330543
+all,Spring,Meta+Emb,quartile,Immediate,n_components,0.0062133509610379995
+all,Spring,Meta+Emb,quartile,Fast,n_components,0.0013724088246140497
+all,Spring,Meta+Emb,quartile,Normal,n_components,0.00028061663592216695
+all,Spring,Meta+Emb,quartile,Long,n_components,0.002927644817076204
+all,Spring,Meta+Emb,quartile,all (sum),n_components,0.01079402123865042
+all,Spring,Meta+Emb,quartile,Immediate,n_labels,0.006326986391716523
+all,Spring,Meta+Emb,quartile,Fast,n_labels,0.005807311625498367
+all,Spring,Meta+Emb,quartile,Normal,n_labels,0.00028500808128933074
+all,Spring,Meta+Emb,quartile,Long,n_labels,0.014789658563573869
+all,Spring,Meta+Emb,quartile,all (sum),n_labels,0.02720896466207809
+all,Spring,Meta+Emb,quartile,Immediate,n_affects_versions,0.0064581137208689215
+all,Spring,Meta+Emb,quartile,Fast,n_affects_versions,0.0010722289307731696
+all,Spring,Meta+Emb,quartile,Normal,n_affects_versions,0.0
+all,Spring,Meta+Emb,quartile,Long,n_affects_versions,0.0
+all,Spring,Meta+Emb,quartile,all (sum),n_affects_versions,0.007530342651642092
+all,Spring,Meta+Emb,quartile,Immediate,has_assignee,0.05546957273451343
+all,Spring,Meta+Emb,quartile,Fast,has_assignee,0.0
+all,Spring,Meta+Emb,quartile,Normal,has_assignee,0.005600046303434202
+all,Spring,Meta+Emb,quartile,Long,has_assignee,0.047081664993384564
+all,Spring,Meta+Emb,quartile,all (sum),has_assignee,0.1081512840313322
+all,Spring,Meta+Emb,quartile,Immediate,has_environment,0.006134829353374197
+all,Spring,Meta+Emb,quartile,Fast,has_environment,0.0
+all,Spring,Meta+Emb,quartile,Normal,has_environment,0.0
+all,Spring,Meta+Emb,quartile,Long,has_environment,0.004851277374693843
+all,Spring,Meta+Emb,quartile,all (sum),has_environment,0.010986106728068039
+all,Spring,Meta+Emb,quartile,Immediate,len_summary,0.02303761252285567
+all,Spring,Meta+Emb,quartile,Fast,len_summary,0.003651015268883932
+all,Spring,Meta+Emb,quartile,Normal,len_summary,0.000693183614201964
+all,Spring,Meta+Emb,quartile,Long,len_summary,0.004327095042561733
+all,Spring,Meta+Emb,quartile,all (sum),len_summary,0.0317089064485033
+all,Spring,Meta+Emb,quartile,Immediate,len_description,0.0173835476872121
+all,Spring,Meta+Emb,quartile,Fast,len_description,0.0007370787067269389
+all,Spring,Meta+Emb,quartile,Normal,len_description,0.02358325136635451
+all,Spring,Meta+Emb,quartile,Long,len_description,0.01980944773207783
+all,Spring,Meta+Emb,quartile,all (sum),len_description,0.06151332549237138
+all,Spring,Meta+Emb,quartile,Immediate,n_words_description,0.15209387008428052
+all,Spring,Meta+Emb,quartile,Fast,n_words_description,0.001941087252946219
+all,Spring,Meta+Emb,quartile,Normal,n_words_description,0.001804766406866042
+all,Spring,Meta+Emb,quartile,Long,n_words_description,0.018928325601515895
+all,Spring,Meta+Emb,quartile,all (sum),n_words_description,0.1747680493456087
+all,Spring,Meta+Emb,quartile,Immediate,has_code_block,0.0
+all,Spring,Meta+Emb,quartile,Fast,has_code_block,0.0
+all,Spring,Meta+Emb,quartile,Normal,has_code_block,0.0
+all,Spring,Meta+Emb,quartile,Long,has_code_block,0.0
+all,Spring,Meta+Emb,quartile,all (sum),has_code_block,0.0
+all,Spring,Meta+Emb,quartile,Immediate,n_urls,0.004555676853151486
+all,Spring,Meta+Emb,quartile,Fast,n_urls,0.0
+all,Spring,Meta+Emb,quartile,Normal,n_urls,0.0
+all,Spring,Meta+Emb,quartile,Long,n_urls,0.028805564448109888
+all,Spring,Meta+Emb,quartile,all (sum),n_urls,0.03336124130126138
+all,Spring,Meta+Emb,quartile,Immediate,has_stacktrace,0.0
+all,Spring,Meta+Emb,quartile,Fast,has_stacktrace,5.960447859036041e-05
+all,Spring,Meta+Emb,quartile,Normal,has_stacktrace,0.0
+all,Spring,Meta+Emb,quartile,Long,has_stacktrace,0.00010082763836735347
+all,Spring,Meta+Emb,quartile,all (sum),has_stacktrace,0.00016043211695771387
+all,Spring,Meta+Emb,quartile,Immediate,created_weekday,0.0010663037085312842
+all,Spring,Meta+Emb,quartile,Fast,created_weekday,0.019555337488672074
+all,Spring,Meta+Emb,quartile,Normal,created_weekday,0.0011517274517146917
+all,Spring,Meta+Emb,quartile,Long,created_weekday,6.980682799776897e-05
+all,Spring,Meta+Emb,quartile,all (sum),created_weekday,0.02184317547691582
+all,Spring,Meta+Emb,quartile,Immediate,created_hour,0.017379263070848243
+all,Spring,Meta+Emb,quartile,Fast,created_hour,0.02347857477917747
+all,Spring,Meta+Emb,quartile,Normal,created_hour,0.0028440026708000258
+all,Spring,Meta+Emb,quartile,Long,created_hour,0.0017226580082425808
+all,Spring,Meta+Emb,quartile,all (sum),created_hour,0.04542449852906832
+all,Spring,Meta+Emb,quartile,Immediate,project_backlog,0.016637821355203836
+all,Spring,Meta+Emb,quartile,Fast,project_backlog,0.01881212447151346
+all,Spring,Meta+Emb,quartile,Normal,project_backlog,0.008900681744061502
+all,Spring,Meta+Emb,quartile,Long,project_backlog,0.07099402349389348
+all,Spring,Meta+Emb,quartile,all (sum),project_backlog,0.11534465106467229
+all,Spring,Meta+Emb,quartile,Immediate,project_created_30d,0.04099574311887967
+all,Spring,Meta+Emb,quartile,Fast,project_created_30d,0.06945368899571759
+all,Spring,Meta+Emb,quartile,Normal,project_created_30d,0.0010484344447497613
+all,Spring,Meta+Emb,quartile,Long,project_created_30d,0.16221160283822486
+all,Spring,Meta+Emb,quartile,all (sum),project_created_30d,0.2737094693975719
+all,Spring,Meta+Emb,quartile,Immediate,project_prior_issues,0.02061011874395922
+all,Spring,Meta+Emb,quartile,Fast,project_prior_issues,0.008290434460995783
+all,Spring,Meta+Emb,quartile,Normal,project_prior_issues,0.0043267792948295985
+all,Spring,Meta+Emb,quartile,Long,project_prior_issues,0.021541408952909565
+all,Spring,Meta+Emb,quartile,all (sum),project_prior_issues,0.05476874145269417
+all,Spring,Meta+Emb,quartile,Immediate,project_prior_resolved,0.017744665065605916
+all,Spring,Meta+Emb,quartile,Fast,project_prior_resolved,0.018952518252441288
+all,Spring,Meta+Emb,quartile,Normal,project_prior_resolved,0.004179992675840648
+all,Spring,Meta+Emb,quartile,Long,project_prior_resolved,0.036389461235143715
+all,Spring,Meta+Emb,quartile,all (sum),project_prior_resolved,0.07726663722903157
+all,Spring,Meta+Emb,quartile,Immediate,project_prior_mean_log_hours,0.062369754163883934
+all,Spring,Meta+Emb,quartile,Fast,project_prior_mean_log_hours,0.017896019922943384
+all,Spring,Meta+Emb,quartile,Normal,project_prior_mean_log_hours,0.029201059518608474
+all,Spring,Meta+Emb,quartile,Long,project_prior_mean_log_hours,0.0594591580316216
+all,Spring,Meta+Emb,quartile,all (sum),project_prior_mean_log_hours,0.1689259916370574
+all,Spring,Meta+Emb,quartile,Immediate,reporter_prior_issues,0.008764992422060717
+all,Spring,Meta+Emb,quartile,Fast,reporter_prior_issues,0.008738943232987618
+all,Spring,Meta+Emb,quartile,Normal,reporter_prior_issues,0.0052284567852061035
+all,Spring,Meta+Emb,quartile,Long,reporter_prior_issues,0.035123167532714945
+all,Spring,Meta+Emb,quartile,all (sum),reporter_prior_issues,0.057855559972969386
+all,Spring,Meta+Emb,quartile,Immediate,reporter_prior_resolved,0.20477905256009551
+all,Spring,Meta+Emb,quartile,Fast,reporter_prior_resolved,0.006846888226081403
+all,Spring,Meta+Emb,quartile,Normal,reporter_prior_resolved,0.04124041901352663
+all,Spring,Meta+Emb,quartile,Long,reporter_prior_resolved,0.20403430512435652
+all,Spring,Meta+Emb,quartile,all (sum),reporter_prior_resolved,0.4569006649240601
+all,Spring,Meta+Emb,quartile,Immediate,reporter_prior_mean_log_hours,0.2540717376131538
+all,Spring,Meta+Emb,quartile,Fast,reporter_prior_mean_log_hours,0.013333876056885229
+all,Spring,Meta+Emb,quartile,Normal,reporter_prior_mean_log_hours,0.0386485497813428
+all,Spring,Meta+Emb,quartile,Long,reporter_prior_mean_log_hours,0.05558787421894111
+all,Spring,Meta+Emb,quartile,all (sum),reporter_prior_mean_log_hours,0.361642037670323
+all,Spring,Meta+Emb,quartile,Immediate,type_code,0.017946057494509178
+all,Spring,Meta+Emb,quartile,Fast,type_code,0.037424910967391284
+all,Spring,Meta+Emb,quartile,Normal,type_code,0.020989269992336128
+all,Spring,Meta+Emb,quartile,Long,type_code,0.07977726867404906
+all,Spring,Meta+Emb,quartile,all (sum),type_code,0.15613750712828567
+all,Spring,Meta+Emb,quartile,Immediate,text semantics,0.13890728649931455
+all,Spring,Meta+Emb,quartile,Fast,text semantics,0.1240156283928859
+all,Spring,Meta+Emb,quartile,Normal,text semantics,0.101810782394433
+all,Spring,Meta+Emb,quartile,Long,text semantics,0.12239435887152547
+all,Spring,Meta+Emb,quartile,all (sum),text semantics,0.4871280561581589
+all,MariaDB,Meta,quartile,Immediate,priority_ord,0.007633954650540769
+all,MariaDB,Meta,quartile,Fast,priority_ord,0.038620717115329585
+all,MariaDB,Meta,quartile,Normal,priority_ord,0.005341450394334624
+all,MariaDB,Meta,quartile,Long,priority_ord,0.03063099229063818
+all,MariaDB,Meta,quartile,all (sum),priority_ord,0.08222711445084316
+all,MariaDB,Meta,quartile,Immediate,priority_unset,0.0
+all,MariaDB,Meta,quartile,Fast,priority_unset,0.0
+all,MariaDB,Meta,quartile,Normal,priority_unset,0.0
+all,MariaDB,Meta,quartile,Long,priority_unset,0.0
+all,MariaDB,Meta,quartile,all (sum),priority_unset,0.0
+all,MariaDB,Meta,quartile,Immediate,priority_is_default,0.00210671163668953
+all,MariaDB,Meta,quartile,Fast,priority_is_default,0.006019591139735344
+all,MariaDB,Meta,quartile,Normal,priority_is_default,0.0021918480233692303
+all,MariaDB,Meta,quartile,Long,priority_is_default,0.0039899569758887095
+all,MariaDB,Meta,quartile,all (sum),priority_is_default,0.014308107775682814
+all,MariaDB,Meta,quartile,Immediate,n_components,0.001190154933645399
+all,MariaDB,Meta,quartile,Fast,n_components,0.0025017025496101948
+all,MariaDB,Meta,quartile,Normal,n_components,0.0037452314055158443
+all,MariaDB,Meta,quartile,Long,n_components,0.001944160129402729
+all,MariaDB,Meta,quartile,all (sum),n_components,0.009381249018174167
+all,MariaDB,Meta,quartile,Immediate,n_labels,0.01296860735401849
+all,MariaDB,Meta,quartile,Fast,n_labels,0.009339956039393665
+all,MariaDB,Meta,quartile,Normal,n_labels,0.001770685819649073
+all,MariaDB,Meta,quartile,Long,n_labels,0.0036921596773035695
+all,MariaDB,Meta,quartile,all (sum),n_labels,0.027771408890364793
+all,MariaDB,Meta,quartile,Immediate,n_affects_versions,0.032371896317608534
+all,MariaDB,Meta,quartile,Fast,n_affects_versions,0.016408465109642327
+all,MariaDB,Meta,quartile,Normal,n_affects_versions,0.027181981197689487
+all,MariaDB,Meta,quartile,Long,n_affects_versions,0.05797182460157591
+all,MariaDB,Meta,quartile,all (sum),n_affects_versions,0.13393416722651627
+all,MariaDB,Meta,quartile,Immediate,has_assignee,0.20041380977248507
+all,MariaDB,Meta,quartile,Fast,has_assignee,0.01993060758727184
+all,MariaDB,Meta,quartile,Normal,has_assignee,0.046314884348980526
+all,MariaDB,Meta,quartile,Long,has_assignee,0.1340050702176932
+all,MariaDB,Meta,quartile,all (sum),has_assignee,0.4006643719264306
+all,MariaDB,Meta,quartile,Immediate,has_environment,0.00035544407754346086
+all,MariaDB,Meta,quartile,Fast,has_environment,0.013681603835267715
+all,MariaDB,Meta,quartile,Normal,has_environment,0.0
+all,MariaDB,Meta,quartile,Long,has_environment,0.0027955472774623563
+all,MariaDB,Meta,quartile,all (sum),has_environment,0.016832595190273532
+all,MariaDB,Meta,quartile,Immediate,len_summary,0.01820295409159022
+all,MariaDB,Meta,quartile,Fast,len_summary,0.014347382548601616
+all,MariaDB,Meta,quartile,Normal,len_summary,0.02136575358598881
+all,MariaDB,Meta,quartile,Long,len_summary,0.01723859633797377
+all,MariaDB,Meta,quartile,all (sum),len_summary,0.07115468656415441
+all,MariaDB,Meta,quartile,Immediate,len_description,0.01245223324960682
+all,MariaDB,Meta,quartile,Fast,len_description,0.011678031888672892
+all,MariaDB,Meta,quartile,Normal,len_description,0.015983220985798317
+all,MariaDB,Meta,quartile,Long,len_description,0.01194749004255284
+all,MariaDB,Meta,quartile,all (sum),len_description,0.05206097616663087
+all,MariaDB,Meta,quartile,Immediate,n_words_description,0.08907087819371323
+all,MariaDB,Meta,quartile,Fast,n_words_description,0.01035957723788917
+all,MariaDB,Meta,quartile,Normal,n_words_description,0.022829793045050024
+all,MariaDB,Meta,quartile,Long,n_words_description,0.07284681072600994
+all,MariaDB,Meta,quartile,all (sum),n_words_description,0.19510705920266236
+all,MariaDB,Meta,quartile,Immediate,has_code_block,0.04829670900972327
+all,MariaDB,Meta,quartile,Fast,has_code_block,0.005870205880565962
+all,MariaDB,Meta,quartile,Normal,has_code_block,0.03432800924255132
+all,MariaDB,Meta,quartile,Long,has_code_block,0.04377557946577228
+all,MariaDB,Meta,quartile,all (sum),has_code_block,0.1322705035986128
+all,MariaDB,Meta,quartile,Immediate,n_urls,0.0004861069386330745
+all,MariaDB,Meta,quartile,Fast,n_urls,0.0030463218543257133
+all,MariaDB,Meta,quartile,Normal,n_urls,0.0
+all,MariaDB,Meta,quartile,Long,n_urls,0.009773987597443383
+all,MariaDB,Meta,quartile,all (sum),n_urls,0.01330641639040217
+all,MariaDB,Meta,quartile,Immediate,has_stacktrace,0.0004464205665925565
+all,MariaDB,Meta,quartile,Fast,has_stacktrace,0.0
+all,MariaDB,Meta,quartile,Normal,has_stacktrace,0.0
+all,MariaDB,Meta,quartile,Long,has_stacktrace,0.0009431610975334503
+all,MariaDB,Meta,quartile,all (sum),has_stacktrace,0.0013895816641260068
+all,MariaDB,Meta,quartile,Immediate,created_weekday,0.03036522742695139
+all,MariaDB,Meta,quartile,Fast,created_weekday,0.04018252001515095
+all,MariaDB,Meta,quartile,Normal,created_weekday,0.023241348752174602
+all,MariaDB,Meta,quartile,Long,created_weekday,0.005265092258448075
+all,MariaDB,Meta,quartile,all (sum),created_weekday,0.09905418845272503
+all,MariaDB,Meta,quartile,Immediate,created_hour,0.020507624458293575
+all,MariaDB,Meta,quartile,Fast,created_hour,0.005841822893250832
+all,MariaDB,Meta,quartile,Normal,created_hour,0.015599523314705644
+all,MariaDB,Meta,quartile,Long,created_hour,0.008058985046662049
+all,MariaDB,Meta,quartile,all (sum),created_hour,0.0500079557129121
+all,MariaDB,Meta,quartile,Immediate,project_backlog,0.04366842188185136
+all,MariaDB,Meta,quartile,Fast,project_backlog,0.04047906595922101
+all,MariaDB,Meta,quartile,Normal,project_backlog,0.02823580164778422
+all,MariaDB,Meta,quartile,Long,project_backlog,0.07857367221382813
+all,MariaDB,Meta,quartile,all (sum),project_backlog,0.19095696170268472
+all,MariaDB,Meta,quartile,Immediate,project_created_30d,0.022863503456100616
+all,MariaDB,Meta,quartile,Fast,project_created_30d,0.04711283685557286
+all,MariaDB,Meta,quartile,Normal,project_created_30d,0.024042318219461168
+all,MariaDB,Meta,quartile,Long,project_created_30d,0.025670801082761704
+all,MariaDB,Meta,quartile,all (sum),project_created_30d,0.11968945961389635
+all,MariaDB,Meta,quartile,Immediate,project_prior_issues,0.009670023656178263
+all,MariaDB,Meta,quartile,Fast,project_prior_issues,0.07537809397379225
+all,MariaDB,Meta,quartile,Normal,project_prior_issues,0.015550749502584825
+all,MariaDB,Meta,quartile,Long,project_prior_issues,0.028534363506332025
+all,MariaDB,Meta,quartile,all (sum),project_prior_issues,0.12913323063888738
+all,MariaDB,Meta,quartile,Immediate,project_prior_resolved,0.0221489385600773
+all,MariaDB,Meta,quartile,Fast,project_prior_resolved,0.04700231213744071
+all,MariaDB,Meta,quartile,Normal,project_prior_resolved,0.046636722027695775
+all,MariaDB,Meta,quartile,Long,project_prior_resolved,0.05185874262837881
+all,MariaDB,Meta,quartile,all (sum),project_prior_resolved,0.1676467153535926
+all,MariaDB,Meta,quartile,Immediate,project_prior_mean_log_hours,0.0879380570676969
+all,MariaDB,Meta,quartile,Fast,project_prior_mean_log_hours,0.02729030539354558
+all,MariaDB,Meta,quartile,Normal,project_prior_mean_log_hours,0.05810611223528251
+all,MariaDB,Meta,quartile,Long,project_prior_mean_log_hours,0.02649398403864014
+all,MariaDB,Meta,quartile,all (sum),project_prior_mean_log_hours,0.19982845873516514
+all,MariaDB,Meta,quartile,Immediate,reporter_prior_issues,0.03767161536230669
+all,MariaDB,Meta,quartile,Fast,reporter_prior_issues,0.03769448441745968
+all,MariaDB,Meta,quartile,Normal,reporter_prior_issues,0.05094445556044965
+all,MariaDB,Meta,quartile,Long,reporter_prior_issues,0.022695757330814675
+all,MariaDB,Meta,quartile,all (sum),reporter_prior_issues,0.14900631267103068
+all,MariaDB,Meta,quartile,Immediate,reporter_prior_resolved,0.059014513321863374
+all,MariaDB,Meta,quartile,Fast,reporter_prior_resolved,0.011215227655340835
+all,MariaDB,Meta,quartile,Normal,reporter_prior_resolved,0.03658891650499221
+all,MariaDB,Meta,quartile,Long,reporter_prior_resolved,0.06747667115794871
+all,MariaDB,Meta,quartile,all (sum),reporter_prior_resolved,0.17429532864014513
+all,MariaDB,Meta,quartile,Immediate,reporter_prior_mean_log_hours,0.20731765603072266
+all,MariaDB,Meta,quartile,Fast,reporter_prior_mean_log_hours,0.034377810622282026
+all,MariaDB,Meta,quartile,Normal,reporter_prior_mean_log_hours,0.13461370012073842
+all,MariaDB,Meta,quartile,Long,reporter_prior_mean_log_hours,0.17511460613024787
+all,MariaDB,Meta,quartile,all (sum),reporter_prior_mean_log_hours,0.551423772903991
+all,MariaDB,Meta,quartile,Immediate,type_code,0.0567061011120549
+all,MariaDB,Meta,quartile,Fast,type_code,0.003529774138042964
+all,MariaDB,Meta,quartile,Normal,type_code,0.0003406834875061047
+all,MariaDB,Meta,quartile,Long,type_code,0.058162360442217446
+all,MariaDB,Meta,quartile,all (sum),type_code,0.11873891917982142
+all,MariaDB,Meta+Emb,quartile,Immediate,priority_ord,0.0017000750711086354
+all,MariaDB,Meta+Emb,quartile,Fast,priority_ord,0.02658284704666708
+all,MariaDB,Meta+Emb,quartile,Normal,priority_ord,0.0006814892689398681
+all,MariaDB,Meta+Emb,quartile,Long,priority_ord,0.016623408070117786
+all,MariaDB,Meta+Emb,quartile,all (sum),priority_ord,0.045587819456833364
+all,MariaDB,Meta+Emb,quartile,Immediate,priority_unset,0.0
+all,MariaDB,Meta+Emb,quartile,Fast,priority_unset,0.0
+all,MariaDB,Meta+Emb,quartile,Normal,priority_unset,0.0
+all,MariaDB,Meta+Emb,quartile,Long,priority_unset,0.0
+all,MariaDB,Meta+Emb,quartile,all (sum),priority_unset,0.0
+all,MariaDB,Meta+Emb,quartile,Immediate,priority_is_default,0.0
+all,MariaDB,Meta+Emb,quartile,Fast,priority_is_default,0.0025470666156891335
+all,MariaDB,Meta+Emb,quartile,Normal,priority_is_default,0.0
+all,MariaDB,Meta+Emb,quartile,Long,priority_is_default,0.0
+all,MariaDB,Meta+Emb,quartile,all (sum),priority_is_default,0.0025470666156891335
+all,MariaDB,Meta+Emb,quartile,Immediate,n_components,0.0006371845984286272
+all,MariaDB,Meta+Emb,quartile,Fast,n_components,0.0
+all,MariaDB,Meta+Emb,quartile,Normal,n_components,0.0006970319952676507
+all,MariaDB,Meta+Emb,quartile,Long,n_components,0.0
+all,MariaDB,Meta+Emb,quartile,all (sum),n_components,0.001334216593696278
+all,MariaDB,Meta+Emb,quartile,Immediate,n_labels,0.006408839713129841
+all,MariaDB,Meta+Emb,quartile,Fast,n_labels,0.0019402775317948762
+all,MariaDB,Meta+Emb,quartile,Normal,n_labels,0.0
+all,MariaDB,Meta+Emb,quartile,Long,n_labels,0.0013048127723916262
+all,MariaDB,Meta+Emb,quartile,all (sum),n_labels,0.009653930017316344
+all,MariaDB,Meta+Emb,quartile,Immediate,n_affects_versions,0.013135835690788073
+all,MariaDB,Meta+Emb,quartile,Fast,n_affects_versions,0.001368775753421545
+all,MariaDB,Meta+Emb,quartile,Normal,n_affects_versions,0.01990002827345167
+all,MariaDB,Meta+Emb,quartile,Long,n_affects_versions,0.04304167993488954
+all,MariaDB,Meta+Emb,quartile,all (sum),n_affects_versions,0.07744631965255083
+all,MariaDB,Meta+Emb,quartile,Immediate,has_assignee,0.17957883277003467
+all,MariaDB,Meta+Emb,quartile,Fast,has_assignee,0.0
+all,MariaDB,Meta+Emb,quartile,Normal,has_assignee,0.0482860874780306
+all,MariaDB,Meta+Emb,quartile,Long,has_assignee,0.076081295837106
+all,MariaDB,Meta+Emb,quartile,all (sum),has_assignee,0.30394621608517125
+all,MariaDB,Meta+Emb,quartile,Immediate,has_environment,0.0
+all,MariaDB,Meta+Emb,quartile,Fast,has_environment,0.0
+all,MariaDB,Meta+Emb,quartile,Normal,has_environment,0.0
+all,MariaDB,Meta+Emb,quartile,Long,has_environment,0.0022345303037523893
+all,MariaDB,Meta+Emb,quartile,all (sum),has_environment,0.0022345303037523893
+all,MariaDB,Meta+Emb,quartile,Immediate,len_summary,0.010359243941114565
+all,MariaDB,Meta+Emb,quartile,Fast,len_summary,0.007044308314123574
+all,MariaDB,Meta+Emb,quartile,Normal,len_summary,0.006792212487491923
+all,MariaDB,Meta+Emb,quartile,Long,len_summary,0.006591899547729191
+all,MariaDB,Meta+Emb,quartile,all (sum),len_summary,0.030787664290459253
+all,MariaDB,Meta+Emb,quartile,Immediate,len_description,0.008662703259753955
+all,MariaDB,Meta+Emb,quartile,Fast,len_description,0.001402627347926737
+all,MariaDB,Meta+Emb,quartile,Normal,len_description,0.005264165553051646
+all,MariaDB,Meta+Emb,quartile,Long,len_description,0.006699071955718053
+all,MariaDB,Meta+Emb,quartile,all (sum),len_description,0.02202856811645039
+all,MariaDB,Meta+Emb,quartile,Immediate,n_words_description,0.047077186362157034
+all,MariaDB,Meta+Emb,quartile,Fast,n_words_description,0.0021873262631068274
+all,MariaDB,Meta+Emb,quartile,Normal,n_words_description,0.0018927931140802787
+all,MariaDB,Meta+Emb,quartile,Long,n_words_description,0.036302131506578315
+all,MariaDB,Meta+Emb,quartile,all (sum),n_words_description,0.08745943724592245
+all,MariaDB,Meta+Emb,quartile,Immediate,has_code_block,0.019934239222419638
+all,MariaDB,Meta+Emb,quartile,Fast,has_code_block,0.00033071960724029477
+all,MariaDB,Meta+Emb,quartile,Normal,has_code_block,0.0
+all,MariaDB,Meta+Emb,quartile,Long,has_code_block,0.008941176417639078
+all,MariaDB,Meta+Emb,quartile,all (sum),has_code_block,0.029206135247299012
+all,MariaDB,Meta+Emb,quartile,Immediate,n_urls,0.0
+all,MariaDB,Meta+Emb,quartile,Fast,n_urls,0.0
+all,MariaDB,Meta+Emb,quartile,Normal,n_urls,0.0
+all,MariaDB,Meta+Emb,quartile,Long,n_urls,0.0015161468158830405
+all,MariaDB,Meta+Emb,quartile,all (sum),n_urls,0.0015161468158830405
+all,MariaDB,Meta+Emb,quartile,Immediate,has_stacktrace,0.0
+all,MariaDB,Meta+Emb,quartile,Fast,has_stacktrace,0.0
+all,MariaDB,Meta+Emb,quartile,Normal,has_stacktrace,0.0
+all,MariaDB,Meta+Emb,quartile,Long,has_stacktrace,0.0
+all,MariaDB,Meta+Emb,quartile,all (sum),has_stacktrace,0.0
+all,MariaDB,Meta+Emb,quartile,Immediate,created_weekday,0.01248433096073611
+all,MariaDB,Meta+Emb,quartile,Fast,created_weekday,0.013898801463953416
+all,MariaDB,Meta+Emb,quartile,Normal,created_weekday,0.00423204646537364
+all,MariaDB,Meta+Emb,quartile,Long,created_weekday,0.0
+all,MariaDB,Meta+Emb,quartile,all (sum),created_weekday,0.03061517889006317
+all,MariaDB,Meta+Emb,quartile,Immediate,created_hour,0.007648422089488334
+all,MariaDB,Meta+Emb,quartile,Fast,created_hour,0.0020914796555518414
+all,MariaDB,Meta+Emb,quartile,Normal,created_hour,0.0010359326193215368
+all,MariaDB,Meta+Emb,quartile,Long,created_hour,0.0038093151464561282
+all,MariaDB,Meta+Emb,quartile,all (sum),created_hour,0.014585149510817838
+all,MariaDB,Meta+Emb,quartile,Immediate,project_backlog,0.0073144094424872335
+all,MariaDB,Meta+Emb,quartile,Fast,project_backlog,0.02031841983202533
+all,MariaDB,Meta+Emb,quartile,Normal,project_backlog,0.0032082266375894775
+all,MariaDB,Meta+Emb,quartile,Long,project_backlog,0.04657089723423539
+all,MariaDB,Meta+Emb,quartile,all (sum),project_backlog,0.07741195314633742
+all,MariaDB,Meta+Emb,quartile,Immediate,project_created_30d,0.017022002303008814
+all,MariaDB,Meta+Emb,quartile,Fast,project_created_30d,0.021565832968224657
+all,MariaDB,Meta+Emb,quartile,Normal,project_created_30d,0.003734036664059595
+all,MariaDB,Meta+Emb,quartile,Long,project_created_30d,0.011955126054768022
+all,MariaDB,Meta+Emb,quartile,all (sum),project_created_30d,0.05427699799006108
+all,MariaDB,Meta+Emb,quartile,Immediate,project_prior_issues,0.005364214410258289
+all,MariaDB,Meta+Emb,quartile,Fast,project_prior_issues,0.004138242606005978
+all,MariaDB,Meta+Emb,quartile,Normal,project_prior_issues,0.008667645130656047
+all,MariaDB,Meta+Emb,quartile,Long,project_prior_issues,0.01281529458809486
+all,MariaDB,Meta+Emb,quartile,all (sum),project_prior_issues,0.030985396735015172
+all,MariaDB,Meta+Emb,quartile,Immediate,project_prior_resolved,0.0024968184630338825
+all,MariaDB,Meta+Emb,quartile,Fast,project_prior_resolved,0.03766286399661045
+all,MariaDB,Meta+Emb,quartile,Normal,project_prior_resolved,0.0038453035883282403
+all,MariaDB,Meta+Emb,quartile,Long,project_prior_resolved,0.03767806315117523
+all,MariaDB,Meta+Emb,quartile,all (sum),project_prior_resolved,0.0816830491991478
+all,MariaDB,Meta+Emb,quartile,Immediate,project_prior_mean_log_hours,0.024673921644896787
+all,MariaDB,Meta+Emb,quartile,Fast,project_prior_mean_log_hours,0.01595423288981487
+all,MariaDB,Meta+Emb,quartile,Normal,project_prior_mean_log_hours,0.010937652341503163
+all,MariaDB,Meta+Emb,quartile,Long,project_prior_mean_log_hours,0.020310040145365842
+all,MariaDB,Meta+Emb,quartile,all (sum),project_prior_mean_log_hours,0.07187584702158066
+all,MariaDB,Meta+Emb,quartile,Immediate,reporter_prior_issues,0.02611606479817274
+all,MariaDB,Meta+Emb,quartile,Fast,reporter_prior_issues,0.004526421669869572
+all,MariaDB,Meta+Emb,quartile,Normal,reporter_prior_issues,0.005134995499402667
+all,MariaDB,Meta+Emb,quartile,Long,reporter_prior_issues,0.020456278181905974
+all,MariaDB,Meta+Emb,quartile,all (sum),reporter_prior_issues,0.056233760149350956
+all,MariaDB,Meta+Emb,quartile,Immediate,reporter_prior_resolved,0.046071238375179326
+all,MariaDB,Meta+Emb,quartile,Fast,reporter_prior_resolved,0.0009702635198160784
+all,MariaDB,Meta+Emb,quartile,Normal,reporter_prior_resolved,0.006298388751594974
+all,MariaDB,Meta+Emb,quartile,Long,reporter_prior_resolved,0.040185242300910855
+all,MariaDB,Meta+Emb,quartile,all (sum),reporter_prior_resolved,0.09352513294750123
+all,MariaDB,Meta+Emb,quartile,Immediate,reporter_prior_mean_log_hours,0.1967887075848504
+all,MariaDB,Meta+Emb,quartile,Fast,reporter_prior_mean_log_hours,0.011754717414188254
+all,MariaDB,Meta+Emb,quartile,Normal,reporter_prior_mean_log_hours,0.07334672671490663
+all,MariaDB,Meta+Emb,quartile,Long,reporter_prior_mean_log_hours,0.1280771808360645
+all,MariaDB,Meta+Emb,quartile,all (sum),reporter_prior_mean_log_hours,0.4099673325500098
+all,MariaDB,Meta+Emb,quartile,Immediate,type_code,0.00796852369626426
+all,MariaDB,Meta+Emb,quartile,Fast,type_code,0.0
+all,MariaDB,Meta+Emb,quartile,Normal,type_code,0.0
+all,MariaDB,Meta+Emb,quartile,Long,type_code,0.004970575318194483
+all,MariaDB,Meta+Emb,quartile,all (sum),type_code,0.012939099014458742
+all,MariaDB,Meta+Emb,quartile,Immediate,text semantics,0.18244005547578424
+all,MariaDB,Meta+Emb,quartile,Fast,text semantics,0.17041306933625994
+all,MariaDB,Meta+Emb,quartile,Normal,text semantics,0.18073346343933686
+all,MariaDB,Meta+Emb,quartile,Long,text semantics,0.1951187406264796
+all,MariaDB,Meta+Emb,quartile,all (sum),text semantics,0.7287053288778607
+all,JiraEcosystem,Meta,quartile,Immediate,priority_ord,0.018004605716964255
+all,JiraEcosystem,Meta,quartile,Fast,priority_ord,0.0011687716043445385
+all,JiraEcosystem,Meta,quartile,Normal,priority_ord,0.008623521659660214
+all,JiraEcosystem,Meta,quartile,Long,priority_ord,0.00573198153640757
+all,JiraEcosystem,Meta,quartile,all (sum),priority_ord,0.033528880517376576
+all,JiraEcosystem,Meta,quartile,Immediate,priority_unset,0.0
+all,JiraEcosystem,Meta,quartile,Fast,priority_unset,0.0
+all,JiraEcosystem,Meta,quartile,Normal,priority_unset,0.0
+all,JiraEcosystem,Meta,quartile,Long,priority_unset,0.0
+all,JiraEcosystem,Meta,quartile,all (sum),priority_unset,0.0
+all,JiraEcosystem,Meta,quartile,Immediate,priority_is_default,0.002898567336852298
+all,JiraEcosystem,Meta,quartile,Fast,priority_is_default,0.00271540318640771
+all,JiraEcosystem,Meta,quartile,Normal,priority_is_default,0.0031367252767554093
+all,JiraEcosystem,Meta,quartile,Long,priority_is_default,0.0008731836693050802
+all,JiraEcosystem,Meta,quartile,all (sum),priority_is_default,0.009623879469320498
+all,JiraEcosystem,Meta,quartile,Immediate,n_components,0.0035066760216180305
+all,JiraEcosystem,Meta,quartile,Fast,n_components,0.003614994902464495
+all,JiraEcosystem,Meta,quartile,Normal,n_components,0.0025366145798597227
+all,JiraEcosystem,Meta,quartile,Long,n_components,0.0016854709043739216
+all,JiraEcosystem,Meta,quartile,all (sum),n_components,0.011343756408316169
+all,JiraEcosystem,Meta,quartile,Immediate,n_labels,0.010387408021523423
+all,JiraEcosystem,Meta,quartile,Fast,n_labels,0.0005139706597216989
+all,JiraEcosystem,Meta,quartile,Normal,n_labels,0.004940242329517003
+all,JiraEcosystem,Meta,quartile,Long,n_labels,0.0008499566271519517
+all,JiraEcosystem,Meta,quartile,all (sum),n_labels,0.016691577637914075
+all,JiraEcosystem,Meta,quartile,Immediate,n_affects_versions,0.023814985736129616
+all,JiraEcosystem,Meta,quartile,Fast,n_affects_versions,0.0011206851056480842
+all,JiraEcosystem,Meta,quartile,Normal,n_affects_versions,0.0012786298208434896
+all,JiraEcosystem,Meta,quartile,Long,n_affects_versions,0.00518303638647833
+all,JiraEcosystem,Meta,quartile,all (sum),n_affects_versions,0.03139733704909952
+all,JiraEcosystem,Meta,quartile,Immediate,has_assignee,0.021322201573438806
+all,JiraEcosystem,Meta,quartile,Fast,has_assignee,0.0
+all,JiraEcosystem,Meta,quartile,Normal,has_assignee,0.0093798681081803
+all,JiraEcosystem,Meta,quartile,Long,has_assignee,0.012783620411481051
+all,JiraEcosystem,Meta,quartile,all (sum),has_assignee,0.04348569009310016
+all,JiraEcosystem,Meta,quartile,Immediate,has_environment,0.004302334997014114
+all,JiraEcosystem,Meta,quartile,Fast,has_environment,0.0
+all,JiraEcosystem,Meta,quartile,Normal,has_environment,0.0006633203840634136
+all,JiraEcosystem,Meta,quartile,Long,has_environment,0.0068271352917667425
+all,JiraEcosystem,Meta,quartile,all (sum),has_environment,0.01179279067284427
+all,JiraEcosystem,Meta,quartile,Immediate,len_summary,0.0029359286374248577
+all,JiraEcosystem,Meta,quartile,Fast,len_summary,0.006457871630862969
+all,JiraEcosystem,Meta,quartile,Normal,len_summary,0.0029094315630094703
+all,JiraEcosystem,Meta,quartile,Long,len_summary,0.002437957980923022
+all,JiraEcosystem,Meta,quartile,all (sum),len_summary,0.014741189812220319
+all,JiraEcosystem,Meta,quartile,Immediate,len_description,0.02204689781869979
+all,JiraEcosystem,Meta,quartile,Fast,len_description,0.006986162288378829
+all,JiraEcosystem,Meta,quartile,Normal,len_description,0.007923552291265012
+all,JiraEcosystem,Meta,quartile,Long,len_description,0.04720547044216734
+all,JiraEcosystem,Meta,quartile,all (sum),len_description,0.08416208284051097
+all,JiraEcosystem,Meta,quartile,Immediate,n_words_description,0.01149946389558001
+all,JiraEcosystem,Meta,quartile,Fast,n_words_description,0.0016519113309510555
+all,JiraEcosystem,Meta,quartile,Normal,n_words_description,0.006364246679729572
+all,JiraEcosystem,Meta,quartile,Long,n_words_description,0.005672971062346758
+all,JiraEcosystem,Meta,quartile,all (sum),n_words_description,0.025188592968607395
+all,JiraEcosystem,Meta,quartile,Immediate,has_code_block,0.0015752026072059755
+all,JiraEcosystem,Meta,quartile,Fast,has_code_block,0.0
+all,JiraEcosystem,Meta,quartile,Normal,has_code_block,0.0
+all,JiraEcosystem,Meta,quartile,Long,has_code_block,0.0007945420418644214
+all,JiraEcosystem,Meta,quartile,all (sum),has_code_block,0.002369744649070397
+all,JiraEcosystem,Meta,quartile,Immediate,n_urls,0.0011577786574196117
+all,JiraEcosystem,Meta,quartile,Fast,n_urls,0.0012682864971931584
+all,JiraEcosystem,Meta,quartile,Normal,n_urls,0.0
+all,JiraEcosystem,Meta,quartile,Long,n_urls,0.0057657809611868
+all,JiraEcosystem,Meta,quartile,all (sum),n_urls,0.00819184611579957
+all,JiraEcosystem,Meta,quartile,Immediate,has_stacktrace,0.000701675323322955
+all,JiraEcosystem,Meta,quartile,Fast,has_stacktrace,0.0004804798761687576
+all,JiraEcosystem,Meta,quartile,Normal,has_stacktrace,0.0002819488893503444
+all,JiraEcosystem,Meta,quartile,Long,has_stacktrace,0.001157451911467959
+all,JiraEcosystem,Meta,quartile,all (sum),has_stacktrace,0.0026215560003100156
+all,JiraEcosystem,Meta,quartile,Immediate,created_weekday,0.02552967417216841
+all,JiraEcosystem,Meta,quartile,Fast,created_weekday,0.012299847993634382
+all,JiraEcosystem,Meta,quartile,Normal,created_weekday,0.016709569225315572
+all,JiraEcosystem,Meta,quartile,Long,created_weekday,0.002643059459356467
+all,JiraEcosystem,Meta,quartile,all (sum),created_weekday,0.05718215085047483
+all,JiraEcosystem,Meta,quartile,Immediate,created_hour,0.015561704780626151
+all,JiraEcosystem,Meta,quartile,Fast,created_hour,0.003893813798159034
+all,JiraEcosystem,Meta,quartile,Normal,created_hour,0.012831630211918623
+all,JiraEcosystem,Meta,quartile,Long,created_hour,0.006082055685022554
+all,JiraEcosystem,Meta,quartile,all (sum),created_hour,0.038369204475726365
+all,JiraEcosystem,Meta,quartile,Immediate,project_backlog,0.03187299298692869
+all,JiraEcosystem,Meta,quartile,Fast,project_backlog,0.00823438959257798
+all,JiraEcosystem,Meta,quartile,Normal,project_backlog,0.022137438227227527
+all,JiraEcosystem,Meta,quartile,Long,project_backlog,0.013949350603739499
+all,JiraEcosystem,Meta,quartile,all (sum),project_backlog,0.0761941714104737
+all,JiraEcosystem,Meta,quartile,Immediate,project_created_30d,0.02239891758121394
+all,JiraEcosystem,Meta,quartile,Fast,project_created_30d,0.028325135523060044
+all,JiraEcosystem,Meta,quartile,Normal,project_created_30d,0.05689277270675028
+all,JiraEcosystem,Meta,quartile,Long,project_created_30d,0.01722603848011672
+all,JiraEcosystem,Meta,quartile,all (sum),project_created_30d,0.12484286429114098
+all,JiraEcosystem,Meta,quartile,Immediate,project_prior_issues,0.03800672945377128
+all,JiraEcosystem,Meta,quartile,Fast,project_prior_issues,0.026854683937903995
+all,JiraEcosystem,Meta,quartile,Normal,project_prior_issues,0.007832199950603113
+all,JiraEcosystem,Meta,quartile,Long,project_prior_issues,0.019891405466723668
+all,JiraEcosystem,Meta,quartile,all (sum),project_prior_issues,0.09258501880900205
+all,JiraEcosystem,Meta,quartile,Immediate,project_prior_resolved,0.00948671772617484
+all,JiraEcosystem,Meta,quartile,Fast,project_prior_resolved,0.016241006843309546
+all,JiraEcosystem,Meta,quartile,Normal,project_prior_resolved,0.013462168114453044
+all,JiraEcosystem,Meta,quartile,Long,project_prior_resolved,0.03295659632957036
+all,JiraEcosystem,Meta,quartile,all (sum),project_prior_resolved,0.07214648901350779
+all,JiraEcosystem,Meta,quartile,Immediate,project_prior_mean_log_hours,0.016143086242065983
+all,JiraEcosystem,Meta,quartile,Fast,project_prior_mean_log_hours,0.012001030459662838
+all,JiraEcosystem,Meta,quartile,Normal,project_prior_mean_log_hours,0.011372606120660754
+all,JiraEcosystem,Meta,quartile,Long,project_prior_mean_log_hours,0.01678190608197567
+all,JiraEcosystem,Meta,quartile,all (sum),project_prior_mean_log_hours,0.056298628904365246
+all,JiraEcosystem,Meta,quartile,Immediate,reporter_prior_issues,0.01817232048705447
+all,JiraEcosystem,Meta,quartile,Fast,reporter_prior_issues,0.016796543503901893
+all,JiraEcosystem,Meta,quartile,Normal,reporter_prior_issues,0.009500906857075532
+all,JiraEcosystem,Meta,quartile,Long,reporter_prior_issues,0.02620876918528744
+all,JiraEcosystem,Meta,quartile,all (sum),reporter_prior_issues,0.07067854003331933
+all,JiraEcosystem,Meta,quartile,Immediate,reporter_prior_resolved,0.019147653224715875
+all,JiraEcosystem,Meta,quartile,Fast,reporter_prior_resolved,0.005155936672420718
+all,JiraEcosystem,Meta,quartile,Normal,reporter_prior_resolved,0.00288136853590815
+all,JiraEcosystem,Meta,quartile,Long,reporter_prior_resolved,0.023168612027770805
+all,JiraEcosystem,Meta,quartile,all (sum),reporter_prior_resolved,0.05035357046081555
+all,JiraEcosystem,Meta,quartile,Immediate,reporter_prior_mean_log_hours,0.032346959020481195
+all,JiraEcosystem,Meta,quartile,Fast,reporter_prior_mean_log_hours,0.028627978214027128
+all,JiraEcosystem,Meta,quartile,Normal,reporter_prior_mean_log_hours,0.03425212213524776
+all,JiraEcosystem,Meta,quartile,Long,reporter_prior_mean_log_hours,0.0369500460741714
+all,JiraEcosystem,Meta,quartile,all (sum),reporter_prior_mean_log_hours,0.1321771054439275
+all,JiraEcosystem,Meta,quartile,Immediate,type_code,0.04038079343274775
+all,JiraEcosystem,Meta,quartile,Fast,type_code,0.010596759528353488
+all,JiraEcosystem,Meta,quartile,Normal,type_code,0.015598998326955578
+all,JiraEcosystem,Meta,quartile,Long,type_code,0.03528736433639797
+all,JiraEcosystem,Meta,quartile,all (sum),type_code,0.10186391562445479
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,priority_ord,0.007195096847503501
+all,JiraEcosystem,Meta+Emb,quartile,Fast,priority_ord,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,priority_ord,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,priority_ord,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),priority_ord,0.007195096847503501
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,priority_unset,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,priority_unset,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,priority_unset,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,priority_unset,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),priority_unset,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,priority_is_default,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,priority_is_default,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,priority_is_default,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,priority_is_default,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),priority_is_default,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,n_components,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,n_components,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,n_components,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,n_components,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),n_components,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,n_labels,0.0023854025261408653
+all,JiraEcosystem,Meta+Emb,quartile,Fast,n_labels,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,n_labels,0.007382474984383072
+all,JiraEcosystem,Meta+Emb,quartile,Long,n_labels,0.0010822045237256054
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),n_labels,0.010850082034249543
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,n_affects_versions,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,n_affects_versions,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,n_affects_versions,0.00035590790543252
+all,JiraEcosystem,Meta+Emb,quartile,Long,n_affects_versions,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),n_affects_versions,0.00035590790543252
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,has_assignee,0.020552778813982597
+all,JiraEcosystem,Meta+Emb,quartile,Fast,has_assignee,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,has_assignee,0.006612587146073426
+all,JiraEcosystem,Meta+Emb,quartile,Long,has_assignee,0.029681391927748445
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),has_assignee,0.05684675788780447
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,has_environment,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,has_environment,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,has_environment,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,has_environment,0.012510595369860635
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),has_environment,0.012510595369860635
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,len_summary,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,len_summary,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,len_summary,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,len_summary,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),len_summary,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,len_description,0.009854310069960645
+all,JiraEcosystem,Meta+Emb,quartile,Fast,len_description,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,len_description,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,len_description,0.007527874426491328
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),len_description,0.01738218449645197
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,n_words_description,0.004438804207315676
+all,JiraEcosystem,Meta+Emb,quartile,Fast,n_words_description,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,n_words_description,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,n_words_description,0.012861955724670684
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),n_words_description,0.017300759931986362
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,has_code_block,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,has_code_block,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,has_code_block,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,has_code_block,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),has_code_block,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,n_urls,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,n_urls,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,n_urls,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,n_urls,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),n_urls,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,has_stacktrace,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,has_stacktrace,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Normal,has_stacktrace,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,has_stacktrace,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),has_stacktrace,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,created_weekday,0.05367721066722707
+all,JiraEcosystem,Meta+Emb,quartile,Fast,created_weekday,0.018758292736934773
+all,JiraEcosystem,Meta+Emb,quartile,Normal,created_weekday,0.0032774958553282354
+all,JiraEcosystem,Meta+Emb,quartile,Long,created_weekday,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),created_weekday,0.07571299925949007
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,created_hour,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Fast,created_hour,0.0030970939165874053
+all,JiraEcosystem,Meta+Emb,quartile,Normal,created_hour,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,created_hour,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),created_hour,0.0030970939165874053
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,project_backlog,0.03539837831381424
+all,JiraEcosystem,Meta+Emb,quartile,Fast,project_backlog,0.002598739856599924
+all,JiraEcosystem,Meta+Emb,quartile,Normal,project_backlog,0.004669688655455847
+all,JiraEcosystem,Meta+Emb,quartile,Long,project_backlog,0.007807663916834448
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),project_backlog,0.05047447074270446
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,project_created_30d,0.012596875744814882
+all,JiraEcosystem,Meta+Emb,quartile,Fast,project_created_30d,0.030702424126275333
+all,JiraEcosystem,Meta+Emb,quartile,Normal,project_created_30d,0.05708950134562854
+all,JiraEcosystem,Meta+Emb,quartile,Long,project_created_30d,0.020106080596846213
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),project_created_30d,0.12049488181356496
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,project_prior_issues,0.03136327956259025
+all,JiraEcosystem,Meta+Emb,quartile,Fast,project_prior_issues,0.007710930196811371
+all,JiraEcosystem,Meta+Emb,quartile,Normal,project_prior_issues,0.02131802392896669
+all,JiraEcosystem,Meta+Emb,quartile,Long,project_prior_issues,0.005855483386804421
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),project_prior_issues,0.06624771707517273
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,project_prior_resolved,0.00367280184733164
+all,JiraEcosystem,Meta+Emb,quartile,Fast,project_prior_resolved,0.024843955925666877
+all,JiraEcosystem,Meta+Emb,quartile,Normal,project_prior_resolved,0.0006806642382803713
+all,JiraEcosystem,Meta+Emb,quartile,Long,project_prior_resolved,0.0029160492137684573
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),project_prior_resolved,0.032113471225047346
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,project_prior_mean_log_hours,0.06119420567765928
+all,JiraEcosystem,Meta+Emb,quartile,Fast,project_prior_mean_log_hours,0.014909370110221242
+all,JiraEcosystem,Meta+Emb,quartile,Normal,project_prior_mean_log_hours,0.04158768807830868
+all,JiraEcosystem,Meta+Emb,quartile,Long,project_prior_mean_log_hours,0.03992970702757667
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),project_prior_mean_log_hours,0.15762097089376587
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,reporter_prior_issues,0.0008895594895989388
+all,JiraEcosystem,Meta+Emb,quartile,Fast,reporter_prior_issues,0.0012620581309257437
+all,JiraEcosystem,Meta+Emb,quartile,Normal,reporter_prior_issues,0.0005625069494532758
+all,JiraEcosystem,Meta+Emb,quartile,Long,reporter_prior_issues,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),reporter_prior_issues,0.0027141245699779585
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,reporter_prior_resolved,0.0006902664602150792
+all,JiraEcosystem,Meta+Emb,quartile,Fast,reporter_prior_resolved,0.0018238004425986491
+all,JiraEcosystem,Meta+Emb,quartile,Normal,reporter_prior_resolved,0.0
+all,JiraEcosystem,Meta+Emb,quartile,Long,reporter_prior_resolved,0.0
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),reporter_prior_resolved,0.0025140669028137284
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,reporter_prior_mean_log_hours,0.040506493381168976
+all,JiraEcosystem,Meta+Emb,quartile,Fast,reporter_prior_mean_log_hours,0.007723655889215877
+all,JiraEcosystem,Meta+Emb,quartile,Normal,reporter_prior_mean_log_hours,0.01116619844737172
+all,JiraEcosystem,Meta+Emb,quartile,Long,reporter_prior_mean_log_hours,0.044949031850767755
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),reporter_prior_mean_log_hours,0.10434537956852433
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,type_code,0.01735177566760393
+all,JiraEcosystem,Meta+Emb,quartile,Fast,type_code,0.003800139549313707
+all,JiraEcosystem,Meta+Emb,quartile,Normal,type_code,0.007838438276725073
+all,JiraEcosystem,Meta+Emb,quartile,Long,type_code,0.024339397718335366
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),type_code,0.053329751211978076
+all,JiraEcosystem,Meta+Emb,quartile,Immediate,text semantics,0.012134615022942087
+all,JiraEcosystem,Meta+Emb,quartile,Fast,text semantics,0.019880384483431265
+all,JiraEcosystem,Meta+Emb,quartile,Normal,text semantics,0.014891774288478168
+all,JiraEcosystem,Meta+Emb,quartile,Long,text semantics,0.026668892395833
+all,JiraEcosystem,Meta+Emb,quartile,all (sum),text semantics,0.07357566619068452
+all,Apache,Meta,quartile,Immediate,priority_ord,0.0333038814344347
+all,Apache,Meta,quartile,Fast,priority_ord,0.031637746262253304
+all,Apache,Meta,quartile,Normal,priority_ord,0.009083784379717763
+all,Apache,Meta,quartile,Long,priority_ord,0.06132387406298931
+all,Apache,Meta,quartile,all (sum),priority_ord,0.13534928613939506
+all,Apache,Meta,quartile,Immediate,priority_unset,0.0
+all,Apache,Meta,quartile,Fast,priority_unset,0.0
+all,Apache,Meta,quartile,Normal,priority_unset,0.0
+all,Apache,Meta,quartile,Long,priority_unset,0.0
+all,Apache,Meta,quartile,all (sum),priority_unset,0.0
+all,Apache,Meta,quartile,Immediate,priority_is_default,0.0023078124741176907
+all,Apache,Meta,quartile,Fast,priority_is_default,0.01924007508340475
+all,Apache,Meta,quartile,Normal,priority_is_default,0.0019246331377759294
+all,Apache,Meta,quartile,Long,priority_is_default,0.027701287859085086
+all,Apache,Meta,quartile,all (sum),priority_is_default,0.05117380855438346
+all,Apache,Meta,quartile,Immediate,n_components,0.00900756865820929
+all,Apache,Meta,quartile,Fast,n_components,0.002648778898144459
+all,Apache,Meta,quartile,Normal,n_components,0.001947238382410737
+all,Apache,Meta,quartile,Long,n_components,0.009639767601630548
+all,Apache,Meta,quartile,all (sum),n_components,0.023243353540395036
+all,Apache,Meta,quartile,Immediate,n_labels,0.0014908420234428935
+all,Apache,Meta,quartile,Fast,n_labels,0.003882281270254463
+all,Apache,Meta,quartile,Normal,n_labels,0.0018552673853171227
+all,Apache,Meta,quartile,Long,n_labels,0.027096561648870032
+all,Apache,Meta,quartile,all (sum),n_labels,0.03432495232788451
+all,Apache,Meta,quartile,Immediate,n_affects_versions,0.003540843074184793
+all,Apache,Meta,quartile,Fast,n_affects_versions,0.00851805052300123
+all,Apache,Meta,quartile,Normal,n_affects_versions,0.008950822495769053
+all,Apache,Meta,quartile,Long,n_affects_versions,0.010449099243789619
+all,Apache,Meta,quartile,all (sum),n_affects_versions,0.031458815336744696
+all,Apache,Meta,quartile,Immediate,has_assignee,0.07938500401083291
+all,Apache,Meta,quartile,Fast,has_assignee,0.09567745312849349
+all,Apache,Meta,quartile,Normal,has_assignee,0.003370756972683195
+all,Apache,Meta,quartile,Long,has_assignee,0.28218903201923634
+all,Apache,Meta,quartile,all (sum),has_assignee,0.4606222461312459
+all,Apache,Meta,quartile,Immediate,has_environment,0.0006162765329037558
+all,Apache,Meta,quartile,Fast,has_environment,0.0004178575338688608
+all,Apache,Meta,quartile,Normal,has_environment,0.0008811655231322112
+all,Apache,Meta,quartile,Long,has_environment,0.002944747338972388
+all,Apache,Meta,quartile,all (sum),has_environment,0.004860046928877216
+all,Apache,Meta,quartile,Immediate,len_summary,0.021274813984678814
+all,Apache,Meta,quartile,Fast,len_summary,0.010724997992133448
+all,Apache,Meta,quartile,Normal,len_summary,0.015989306666074177
+all,Apache,Meta,quartile,Long,len_summary,0.013634785065124092
+all,Apache,Meta,quartile,all (sum),len_summary,0.061623903708010526
+all,Apache,Meta,quartile,Immediate,len_description,0.019741284122151825
+all,Apache,Meta,quartile,Fast,len_description,0.011933990214866533
+all,Apache,Meta,quartile,Normal,len_description,0.01909871985743097
+all,Apache,Meta,quartile,Long,len_description,0.026057036503044702
+all,Apache,Meta,quartile,all (sum),len_description,0.07683103069749403
+all,Apache,Meta,quartile,Immediate,n_words_description,0.2835545865210749
+all,Apache,Meta,quartile,Fast,n_words_description,0.03889445653576199
+all,Apache,Meta,quartile,Normal,n_words_description,0.04660801045038226
+all,Apache,Meta,quartile,Long,n_words_description,0.09032351795052203
+all,Apache,Meta,quartile,all (sum),n_words_description,0.4593805714577412
+all,Apache,Meta,quartile,Immediate,has_code_block,0.002115681153158266
+all,Apache,Meta,quartile,Fast,has_code_block,0.024482354572399823
+all,Apache,Meta,quartile,Normal,has_code_block,0.0009832777503326372
+all,Apache,Meta,quartile,Long,has_code_block,0.018709261515216936
+all,Apache,Meta,quartile,all (sum),has_code_block,0.04629057499110766
+all,Apache,Meta,quartile,Immediate,n_urls,0.004775243487266113
+all,Apache,Meta,quartile,Fast,n_urls,0.0027018249965793098
+all,Apache,Meta,quartile,Normal,n_urls,0.003443037045643683
+all,Apache,Meta,quartile,Long,n_urls,0.008565073530998217
+all,Apache,Meta,quartile,all (sum),n_urls,0.019485179060487322
+all,Apache,Meta,quartile,Immediate,has_stacktrace,0.015945140405692563
+all,Apache,Meta,quartile,Fast,has_stacktrace,0.0009521570103043965
+all,Apache,Meta,quartile,Normal,has_stacktrace,0.0020558550778402404
+all,Apache,Meta,quartile,Long,has_stacktrace,0.005132554005064461
+all,Apache,Meta,quartile,all (sum),has_stacktrace,0.024085706498901658
+all,Apache,Meta,quartile,Immediate,created_weekday,0.009131780024924957
+all,Apache,Meta,quartile,Fast,created_weekday,0.19904908535095206
+all,Apache,Meta,quartile,Normal,created_weekday,0.15394633993546197
+all,Apache,Meta,quartile,Long,created_weekday,0.005334029179960248
+all,Apache,Meta,quartile,all (sum),created_weekday,0.36746123449129925
+all,Apache,Meta,quartile,Immediate,created_hour,0.12356129793987193
+all,Apache,Meta,quartile,Fast,created_hour,0.04532973199460261
+all,Apache,Meta,quartile,Normal,created_hour,0.014596011191394063
+all,Apache,Meta,quartile,Long,created_hour,0.016892954670864806
+all,Apache,Meta,quartile,all (sum),created_hour,0.20037999579673338
+all,Apache,Meta,quartile,Immediate,project_backlog,0.3710808198313184
+all,Apache,Meta,quartile,Fast,project_backlog,0.02770700096614119
+all,Apache,Meta,quartile,Normal,project_backlog,0.16035386877943406
+all,Apache,Meta,quartile,Long,project_backlog,0.16454110976136674
+all,Apache,Meta,quartile,all (sum),project_backlog,0.7236827993382604
+all,Apache,Meta,quartile,Immediate,project_created_30d,0.05845198857412388
+all,Apache,Meta,quartile,Fast,project_created_30d,0.03843129072670135
+all,Apache,Meta,quartile,Normal,project_created_30d,0.0427311164253515
+all,Apache,Meta,quartile,Long,project_created_30d,0.08462696707164068
+all,Apache,Meta,quartile,all (sum),project_created_30d,0.22424136279781742
+all,Apache,Meta,quartile,Immediate,project_prior_issues,0.06777777187794824
+all,Apache,Meta,quartile,Fast,project_prior_issues,0.10327167553331264
+all,Apache,Meta,quartile,Normal,project_prior_issues,0.04185540149015266
+all,Apache,Meta,quartile,Long,project_prior_issues,0.025471675169516875
+all,Apache,Meta,quartile,all (sum),project_prior_issues,0.2383765240709304
+all,Apache,Meta,quartile,Immediate,project_prior_resolved,0.018154491440451958
+all,Apache,Meta,quartile,Fast,project_prior_resolved,0.0826644328841433
+all,Apache,Meta,quartile,Normal,project_prior_resolved,0.038312183714832033
+all,Apache,Meta,quartile,Long,project_prior_resolved,0.044114491553293625
+all,Apache,Meta,quartile,all (sum),project_prior_resolved,0.1832455995927209
+all,Apache,Meta,quartile,Immediate,project_prior_mean_log_hours,0.1096497731163342
+all,Apache,Meta,quartile,Fast,project_prior_mean_log_hours,0.032983880651067776
+all,Apache,Meta,quartile,Normal,project_prior_mean_log_hours,0.05684237735852402
+all,Apache,Meta,quartile,Long,project_prior_mean_log_hours,0.3228930058409802
+all,Apache,Meta,quartile,all (sum),project_prior_mean_log_hours,0.5223690369669062
+all,Apache,Meta,quartile,Immediate,reporter_prior_issues,0.03043184320576494
+all,Apache,Meta,quartile,Fast,reporter_prior_issues,0.03312015874759165
+all,Apache,Meta,quartile,Normal,reporter_prior_issues,0.042449452189278675
+all,Apache,Meta,quartile,Long,reporter_prior_issues,0.056852362495227536
+all,Apache,Meta,quartile,all (sum),reporter_prior_issues,0.1628538166378628
+all,Apache,Meta,quartile,Immediate,reporter_prior_resolved,0.11497695037064358
+all,Apache,Meta,quartile,Fast,reporter_prior_resolved,0.04864340485141209
+all,Apache,Meta,quartile,Normal,reporter_prior_resolved,0.07360742760804229
+all,Apache,Meta,quartile,Long,reporter_prior_resolved,0.08993871411467146
+all,Apache,Meta,quartile,all (sum),reporter_prior_resolved,0.3271664969447694
+all,Apache,Meta,quartile,Immediate,reporter_prior_mean_log_hours,0.6230237111536945
+all,Apache,Meta,quartile,Fast,reporter_prior_mean_log_hours,0.17139101796597003
+all,Apache,Meta,quartile,Normal,reporter_prior_mean_log_hours,0.2703634529250534
+all,Apache,Meta,quartile,Long,reporter_prior_mean_log_hours,0.322539121398008
+all,Apache,Meta,quartile,all (sum),reporter_prior_mean_log_hours,1.387317303442726
+all,Apache,Meta,quartile,Immediate,type_code,0.0635709690327866
+all,Apache,Meta,quartile,Fast,type_code,0.07021280923698087
+all,Apache,Meta,quartile,Normal,type_code,0.03985784304583662
+all,Apache,Meta,quartile,Long,type_code,0.17440887321514123
+all,Apache,Meta,quartile,all (sum),type_code,0.3480504945307453
+all,Apache,Meta+Emb,quartile,Immediate,priority_ord,0.012735437627404486
+all,Apache,Meta+Emb,quartile,Fast,priority_ord,0.024978498500472672
+all,Apache,Meta+Emb,quartile,Normal,priority_ord,0.0011339615144605056
+all,Apache,Meta+Emb,quartile,Long,priority_ord,0.05549408797970936
+all,Apache,Meta+Emb,quartile,all (sum),priority_ord,0.09434198562204701
+all,Apache,Meta+Emb,quartile,Immediate,priority_unset,0.0
+all,Apache,Meta+Emb,quartile,Fast,priority_unset,0.0
+all,Apache,Meta+Emb,quartile,Normal,priority_unset,0.0
+all,Apache,Meta+Emb,quartile,Long,priority_unset,0.0
+all,Apache,Meta+Emb,quartile,all (sum),priority_unset,0.0
+all,Apache,Meta+Emb,quartile,Immediate,priority_is_default,0.003946821011852094
+all,Apache,Meta+Emb,quartile,Fast,priority_is_default,0.017652825715734902
+all,Apache,Meta+Emb,quartile,Normal,priority_is_default,0.0
+all,Apache,Meta+Emb,quartile,Long,priority_is_default,0.02350980023274535
+all,Apache,Meta+Emb,quartile,all (sum),priority_is_default,0.04510944696033235
+all,Apache,Meta+Emb,quartile,Immediate,n_components,0.0061988703869721926
+all,Apache,Meta+Emb,quartile,Fast,n_components,0.0005405516952421833
+all,Apache,Meta+Emb,quartile,Normal,n_components,0.0
+all,Apache,Meta+Emb,quartile,Long,n_components,0.007078105032996551
+all,Apache,Meta+Emb,quartile,all (sum),n_components,0.013817527115210927
+all,Apache,Meta+Emb,quartile,Immediate,n_labels,0.00021371272580953708
+all,Apache,Meta+Emb,quartile,Fast,n_labels,0.0018896969583137746
+all,Apache,Meta+Emb,quartile,Normal,n_labels,0.0018224134108737668
+all,Apache,Meta+Emb,quartile,Long,n_labels,0.0293531242221172
+all,Apache,Meta+Emb,quartile,all (sum),n_labels,0.03327894731711428
+all,Apache,Meta+Emb,quartile,Immediate,n_affects_versions,0.002908918977792541
+all,Apache,Meta+Emb,quartile,Fast,n_affects_versions,0.0
+all,Apache,Meta+Emb,quartile,Normal,n_affects_versions,0.0031997185445611265
+all,Apache,Meta+Emb,quartile,Long,n_affects_versions,0.0006692546249968094
+all,Apache,Meta+Emb,quartile,all (sum),n_affects_versions,0.006777892147350477
+all,Apache,Meta+Emb,quartile,Immediate,has_assignee,0.12920861719062438
+all,Apache,Meta+Emb,quartile,Fast,has_assignee,0.08885696738500558
+all,Apache,Meta+Emb,quartile,Normal,has_assignee,0.004063001757541089
+all,Apache,Meta+Emb,quartile,Long,has_assignee,0.2793859806237333
+all,Apache,Meta+Emb,quartile,all (sum),has_assignee,0.5015145669569043
+all,Apache,Meta+Emb,quartile,Immediate,has_environment,0.0
+all,Apache,Meta+Emb,quartile,Fast,has_environment,0.0
+all,Apache,Meta+Emb,quartile,Normal,has_environment,0.0
+all,Apache,Meta+Emb,quartile,Long,has_environment,0.004070288904427407
+all,Apache,Meta+Emb,quartile,all (sum),has_environment,0.004070288904427407
+all,Apache,Meta+Emb,quartile,Immediate,len_summary,0.001859422983970372
+all,Apache,Meta+Emb,quartile,Fast,len_summary,0.0006497234981301035
+all,Apache,Meta+Emb,quartile,Normal,len_summary,0.002097353440286319
+all,Apache,Meta+Emb,quartile,Long,len_summary,0.0014675455365641482
+all,Apache,Meta+Emb,quartile,all (sum),len_summary,0.0060740454589509425
+all,Apache,Meta+Emb,quartile,Immediate,len_description,0.06327398671514671
+all,Apache,Meta+Emb,quartile,Fast,len_description,0.002006338400921947
+all,Apache,Meta+Emb,quartile,Normal,len_description,0.006754447936998115
+all,Apache,Meta+Emb,quartile,Long,len_description,0.021911992468938924
+all,Apache,Meta+Emb,quartile,all (sum),len_description,0.09394676552200569
+all,Apache,Meta+Emb,quartile,Immediate,n_words_description,0.12861224688837275
+all,Apache,Meta+Emb,quartile,Fast,n_words_description,0.006963492187633418
+all,Apache,Meta+Emb,quartile,Normal,n_words_description,0.017578577235242025
+all,Apache,Meta+Emb,quartile,Long,n_words_description,0.04018632093872751
+all,Apache,Meta+Emb,quartile,all (sum),n_words_description,0.19334063724997572
+all,Apache,Meta+Emb,quartile,Immediate,has_code_block,0.0
+all,Apache,Meta+Emb,quartile,Fast,has_code_block,0.0031900998280443246
+all,Apache,Meta+Emb,quartile,Normal,has_code_block,0.0
+all,Apache,Meta+Emb,quartile,Long,has_code_block,0.0001673343938469522
+all,Apache,Meta+Emb,quartile,all (sum),has_code_block,0.003357434221891277
+all,Apache,Meta+Emb,quartile,Immediate,n_urls,0.0
+all,Apache,Meta+Emb,quartile,Fast,n_urls,0.0005578774095078226
+all,Apache,Meta+Emb,quartile,Normal,n_urls,0.0
+all,Apache,Meta+Emb,quartile,Long,n_urls,0.011309541244074154
+all,Apache,Meta+Emb,quartile,all (sum),n_urls,0.011867418653581978
+all,Apache,Meta+Emb,quartile,Immediate,has_stacktrace,0.004236022966729166
+all,Apache,Meta+Emb,quartile,Fast,has_stacktrace,0.0003567047355233607
+all,Apache,Meta+Emb,quartile,Normal,has_stacktrace,0.0
+all,Apache,Meta+Emb,quartile,Long,has_stacktrace,0.0
+all,Apache,Meta+Emb,quartile,all (sum),has_stacktrace,0.0045927277022525265
+all,Apache,Meta+Emb,quartile,Immediate,created_weekday,0.002323161826905087
+all,Apache,Meta+Emb,quartile,Fast,created_weekday,0.20506696603003624
+all,Apache,Meta+Emb,quartile,Normal,created_weekday,0.14515578038451532
+all,Apache,Meta+Emb,quartile,Long,created_weekday,0.0035400800076799727
+all,Apache,Meta+Emb,quartile,all (sum),created_weekday,0.3560859882491366
+all,Apache,Meta+Emb,quartile,Immediate,created_hour,0.1172193137936455
+all,Apache,Meta+Emb,quartile,Fast,created_hour,0.036354612320381556
+all,Apache,Meta+Emb,quartile,Normal,created_hour,0.006584666610980197
+all,Apache,Meta+Emb,quartile,Long,created_hour,0.010607051267310907
+all,Apache,Meta+Emb,quartile,all (sum),created_hour,0.17076564399231817
+all,Apache,Meta+Emb,quartile,Immediate,project_backlog,0.36966476189744185
+all,Apache,Meta+Emb,quartile,Fast,project_backlog,0.018628918268660175
+all,Apache,Meta+Emb,quartile,Normal,project_backlog,0.13026630046335272
+all,Apache,Meta+Emb,quartile,Long,project_backlog,0.11421371148881078
+all,Apache,Meta+Emb,quartile,all (sum),project_backlog,0.6327736921182655
+all,Apache,Meta+Emb,quartile,Immediate,project_created_30d,0.04899706489089956
+all,Apache,Meta+Emb,quartile,Fast,project_created_30d,0.02493802047535604
+all,Apache,Meta+Emb,quartile,Normal,project_created_30d,0.031529377231572966
+all,Apache,Meta+Emb,quartile,Long,project_created_30d,0.11974734330856986
+all,Apache,Meta+Emb,quartile,all (sum),project_created_30d,0.22521180590639844
+all,Apache,Meta+Emb,quartile,Immediate,project_prior_issues,0.04746007447008803
+all,Apache,Meta+Emb,quartile,Fast,project_prior_issues,0.0461157531502098
+all,Apache,Meta+Emb,quartile,Normal,project_prior_issues,0.051436398696971114
+all,Apache,Meta+Emb,quartile,Long,project_prior_issues,0.02207647765510446
+all,Apache,Meta+Emb,quartile,all (sum),project_prior_issues,0.1670887039723734
+all,Apache,Meta+Emb,quartile,Immediate,project_prior_resolved,0.031336894634556696
+all,Apache,Meta+Emb,quartile,Fast,project_prior_resolved,0.08886909550486798
+all,Apache,Meta+Emb,quartile,Normal,project_prior_resolved,0.020530954407414957
+all,Apache,Meta+Emb,quartile,Long,project_prior_resolved,0.034374045032782574
+all,Apache,Meta+Emb,quartile,all (sum),project_prior_resolved,0.1751109895796222
+all,Apache,Meta+Emb,quartile,Immediate,project_prior_mean_log_hours,0.14099116920177765
+all,Apache,Meta+Emb,quartile,Fast,project_prior_mean_log_hours,0.0108179683236236
+all,Apache,Meta+Emb,quartile,Normal,project_prior_mean_log_hours,0.10237755694399299
+all,Apache,Meta+Emb,quartile,Long,project_prior_mean_log_hours,0.24817595018677965
+all,Apache,Meta+Emb,quartile,all (sum),project_prior_mean_log_hours,0.5023626446561739
+all,Apache,Meta+Emb,quartile,Immediate,reporter_prior_issues,0.02052300302112239
+all,Apache,Meta+Emb,quartile,Fast,reporter_prior_issues,0.01719108023607233
+all,Apache,Meta+Emb,quartile,Normal,reporter_prior_issues,0.05404387303179791
+all,Apache,Meta+Emb,quartile,Long,reporter_prior_issues,0.023676734659432746
+all,Apache,Meta+Emb,quartile,all (sum),reporter_prior_issues,0.11543469094842539
+all,Apache,Meta+Emb,quartile,Immediate,reporter_prior_resolved,0.14456641616118976
+all,Apache,Meta+Emb,quartile,Fast,reporter_prior_resolved,0.0490851886775139
+all,Apache,Meta+Emb,quartile,Normal,reporter_prior_resolved,0.07684847965335116
+all,Apache,Meta+Emb,quartile,Long,reporter_prior_resolved,0.08643911127085972
+all,Apache,Meta+Emb,quartile,all (sum),reporter_prior_resolved,0.35693919576291455
+all,Apache,Meta+Emb,quartile,Immediate,reporter_prior_mean_log_hours,0.5487333933781976
+all,Apache,Meta+Emb,quartile,Fast,reporter_prior_mean_log_hours,0.1282846672780369
+all,Apache,Meta+Emb,quartile,Normal,reporter_prior_mean_log_hours,0.2002472696108724
+all,Apache,Meta+Emb,quartile,Long,reporter_prior_mean_log_hours,0.3321411690174995
+all,Apache,Meta+Emb,quartile,all (sum),reporter_prior_mean_log_hours,1.2094064992846065
+all,Apache,Meta+Emb,quartile,Immediate,type_code,0.013795824318731996
+all,Apache,Meta+Emb,quartile,Fast,type_code,0.02429942640046246
+all,Apache,Meta+Emb,quartile,Normal,type_code,0.0030933704504037666
+all,Apache,Meta+Emb,quartile,Long,type_code,0.09814972322166876
+all,Apache,Meta+Emb,quartile,all (sum),type_code,0.139338344391267
+all,Apache,Meta+Emb,quartile,Immediate,text semantics,0.2781161021068049
+all,Apache,Meta+Emb,quartile,Fast,text semantics,0.13224407795312376
+all,Apache,Meta+Emb,quartile,Normal,text semantics,0.14260028673435207
+all,Apache,Meta+Emb,quartile,Long,text semantics,0.24443495384203706
+all,Apache,Meta+Emb,quartile,all (sum),text semantics,0.7973954206363177

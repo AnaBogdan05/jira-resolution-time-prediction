@@ -1,0 +1,40 @@
+\begin{table}
+\caption{Transfer gap (cross - within macro-F1) for every configuration, bug scope, mean over seven organizations. Orgs worse/better: organizations whose 95\% paired bootstrap CI of the gap lies entirely below/above zero.}
+\label{tab:T4b_cross_summary_bug}
+\begin{tabular}{lllrrrrrr}
+\toprule
+Classes & Model & Features & Within & Cross & Gap & Orgs worse & Orgs better & Wilcoxon p \\
+\midrule
+Fixed & LogReg & Meta & 0.316 & 0.289 & -0.027 & 4 & 2 & 0.297 \\
+Fixed & LogReg & TF-IDF & 0.297 & 0.270 & -0.028 & 4 & 0 & 0.031 \\
+Fixed & LogReg & Emb & 0.291 & 0.261 & -0.030 & 5 & 0 & 0.031 \\
+Fixed & LogReg & Meta+TF-IDF & 0.329 & 0.299 & -0.030 & 3 & 1 & 0.219 \\
+Fixed & LogReg & Meta+Emb & 0.320 & 0.297 & -0.023 & 3 & 1 & 0.297 \\
+Fixed & RandomForest & Meta & 0.308 & 0.301 & -0.007 & 4 & 2 & 0.688 \\
+Fixed & RandomForest & TF-IDF & 0.270 & 0.253 & -0.018 & 4 & 1 & 0.297 \\
+Fixed & RandomForest & Emb & 0.239 & 0.233 & -0.006 & 3 & 4 & 0.812 \\
+Fixed & RandomForest & Meta+TF-IDF & 0.305 & 0.300 & -0.005 & 3 & 2 & 0.938 \\
+Fixed & RandomForest & Meta+Emb & 0.288 & 0.286 & -0.003 & 5 & 2 & 0.938 \\
+Fixed & LightGBM & Meta & 0.323 & 0.303 & -0.020 & 3 & 0 & 0.219 \\
+Fixed & LightGBM & TF-IDF & 0.295 & 0.273 & -0.022 & 3 & 0 & 0.078 \\
+Fixed & LightGBM & Emb & 0.286 & 0.253 & -0.033 & 5 & 0 & 0.047 \\
+Fixed & LightGBM & Meta+TF-IDF & 0.323 & 0.311 & -0.012 & 3 & 2 & 0.297 \\
+Fixed & LightGBM & Meta+Emb & 0.320 & 0.313 & -0.007 & 3 & 2 & 0.578 \\
+Quartile & LogReg & Meta & 0.315 & 0.274 & -0.041 & 4 & 1 & 0.219 \\
+Quartile & LogReg & TF-IDF & 0.291 & 0.268 & -0.022 & 3 & 0 & 0.219 \\
+Quartile & LogReg & Emb & 0.287 & 0.252 & -0.035 & 4 & 0 & 0.016 \\
+Quartile & LogReg & Meta+TF-IDF & 0.328 & 0.286 & -0.042 & 3 & 1 & 0.156 \\
+Quartile & LogReg & Meta+Emb & 0.326 & 0.285 & -0.041 & 4 & 1 & 0.156 \\
+Quartile & RandomForest & Meta & 0.311 & 0.304 & -0.008 & 3 & 1 & 0.578 \\
+Quartile & RandomForest & TF-IDF & 0.284 & 0.233 & -0.052 & 6 & 0 & 0.031 \\
+Quartile & RandomForest & Emb & 0.280 & 0.196 & -0.084 & 6 & 0 & 0.016 \\
+Quartile & RandomForest & Meta+TF-IDF & 0.317 & 0.287 & -0.030 & 5 & 2 & 0.156 \\
+Quartile & RandomForest & Meta+Emb & 0.312 & 0.258 & -0.054 & 6 & 1 & 0.047 \\
+Quartile & LightGBM & Meta & 0.317 & 0.303 & -0.014 & 3 & 1 & 0.578 \\
+Quartile & LightGBM & TF-IDF & 0.290 & 0.277 & -0.013 & 3 & 1 & 0.375 \\
+Quartile & LightGBM & Emb & 0.281 & 0.263 & -0.018 & 4 & 0 & 0.078 \\
+Quartile & LightGBM & Meta+TF-IDF & 0.325 & 0.315 & -0.010 & 3 & 1 & 0.578 \\
+Quartile & LightGBM & Meta+Emb & 0.326 & 0.311 & -0.015 & 4 & 1 & 0.469 \\
+\bottomrule
+\end{tabular}
+\end{table}

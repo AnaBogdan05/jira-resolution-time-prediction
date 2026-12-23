@@ -1,0 +1,99 @@
+{
+ "JiraEcosystem": {
+  "Meta": {
+   "params": {
+    "objective": "multiclass",
+    "num_class": 4,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1,
+    "n_estimators": 2000,
+    "learning_rate": 0.07473671639754643,
+    "num_leaves": 50,
+    "min_child_samples": 15,
+    "subsample": 0.8549399180384283,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.9725190170912945,
+    "reg_lambda": 0.5367120583773035
+   },
+   "val_macro_f1": 0.39997883796857014
+  },
+  "TFIDF": {
+   "params": {
+    "objective": "multiclass",
+    "num_class": 4,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1,
+    "n_estimators": 2000,
+    "learning_rate": 0.042877514284170366,
+    "num_leaves": 31,
+    "min_child_samples": 108,
+    "subsample": 0.7655974917858291,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.40640385417231656,
+    "reg_lambda": 1.5232198060285915
+   },
+   "val_macro_f1": 0.33176930556229256
+  },
+  "Emb": {
+   "params": {
+    "objective": "multiclass",
+    "num_class": 4,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1,
+    "n_estimators": 2000,
+    "learning_rate": 0.09687162654183164,
+    "num_leaves": 25,
+    "min_child_samples": 10,
+    "subsample": 0.8456851660403015,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.9324928199523174,
+    "reg_lambda": 3.916677114930859
+   },
+   "val_macro_f1": 0.329074262945519
+  },
+  "Meta+TFIDF": {
+   "params": {
+    "objective": "multiclass",
+    "num_class": 4,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1,
+    "n_estimators": 2000,
+    "learning_rate": 0.0810167556265935,
+    "num_leaves": 24,
+    "min_child_samples": 12,
+    "subsample": 0.9744427686266666,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.9759424231521916,
+    "reg_lambda": 1.7123375973163988
+   },
+   "val_macro_f1": 0.39478564219734513
+  },
+  "Meta+Emb": {
+   "params": {
+    "objective": "multiclass",
+    "num_class": 4,
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1,
+    "verbose": -1,
+    "n_estimators": 2000,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "min_child_samples": 20,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0
+   },
+   "val_macro_f1": 0.39541534841370474
+  }
+ }
+}

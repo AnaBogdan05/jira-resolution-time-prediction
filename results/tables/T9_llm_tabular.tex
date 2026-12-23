@@ -1,0 +1,22 @@
+\begin{tabular}{lllll}
+\toprule
+Classes & Model & Condition & Macro-F1 [95\% CI] & QWK [95\% CI] \\
+\midrule
+Quartile & Llama-3.1-8B & Text, 0-shot & 0.187 [0.183, 0.191] & 0.039 [0.030, 0.049] \\
+Quartile & Llama-3.1-8B & Meta+Text, 0-shot & 0.175 [0.171, 0.179] & 0.023 [0.015, 0.032] \\
+Quartile & Llama-3.1-8B & Meta+Text, 8-shot & 0.273 [0.268, 0.279] & 0.101 [0.090, 0.113] \\
+Quartile & Llama-3.1-8B & Meta+Text, 8-shot (examples from other orgs) & 0.249 [0.244, 0.254] & 0.053 [0.042, 0.064] \\
+Quartile & Qwen3-30B-A3B & Text, 0-shot & 0.175 [0.172, 0.179] & 0.051 [0.045, 0.057] \\
+Quartile & Qwen3-30B-A3B & Meta+Text, 0-shot & 0.185 [0.180, 0.189] & 0.061 [0.054, 0.067] \\
+Quartile & Qwen3-30B-A3B & Meta+Text, 8-shot & 0.280 [0.274, 0.285] & 0.156 [0.144, 0.168] \\
+Quartile & Qwen3-30B-A3B & Meta+Text, 8-shot (examples from other orgs) & 0.254 [0.248, 0.259] & 0.111 [0.100, 0.122] \\
+Fixed & Llama-3.1-8B & Text, 0-shot & 0.178 [0.175, 0.182] & 0.024 [0.014, 0.034] \\
+Fixed & Llama-3.1-8B & Meta+Text, 0-shot & 0.207 [0.202, 0.211] & 0.064 [0.056, 0.072] \\
+Fixed & Llama-3.1-8B & Meta+Text, 8-shot & 0.270 [0.265, 0.276] & 0.117 [0.105, 0.129] \\
+Fixed & Llama-3.1-8B & Meta+Text, 8-shot (examples from other orgs) & 0.249 [0.243, 0.254] & 0.068 [0.056, 0.079] \\
+Fixed & Qwen3-30B-A3B & Text, 0-shot & 0.179 [0.175, 0.183] & 0.054 [0.048, 0.060] \\
+Fixed & Qwen3-30B-A3B & Meta+Text, 0-shot & 0.187 [0.183, 0.191] & 0.057 [0.050, 0.066] \\
+Fixed & Qwen3-30B-A3B & Meta+Text, 8-shot & 0.290 [0.284, 0.295] & 0.171 [0.159, 0.183] \\
+Fixed & Qwen3-30B-A3B & Meta+Text, 8-shot (examples from other orgs) & 0.258 [0.252, 0.263] & 0.119 [0.107, 0.130] \\
+\bottomrule
+\end{tabular}

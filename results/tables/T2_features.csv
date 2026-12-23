@@ -1,0 +1,26 @@
+Feature,Group,At creation?,Definition
+priority_ord,Triage,yes (reconstructed),"Priority at creation (reconstructed), harmonised to 1 = Blocker ... 5 = Trivial; NaN if unset or ""Not Evaluated"""
+priority_unset,Triage,yes (reconstructed),1 if priority at creation has no information
+priority_is_default,Triage,yes (reconstructed),"1 if priority at creation equals the instance's create-screen default (""Major"", or ""Major - P3"" for MongoDB, ""Not Evaluated"" for Qt)"
+type_code,Triage,yes (reconstructed),"Issue type at creation, mapped to the dataset authors' thematic code (Bug Report, Task, ...). Constant in the Bug-only scope"
+n_components,R,yes (reconstructed),Number of components at creation
+n_labels,R,yes (reconstructed),Number of labels at creation
+n_affects_versions,R,yes (reconstructed),"Number of ""affects versions"" at creation"
+has_assignee,R,yes (reconstructed),1 if an assignee was set at creation
+has_environment,Report,yes (reconstructed),1 if the environment field is non-empty at creation
+len_summary,Report,yes (reconstructed),Characters in the summary at creation
+len_description,Report,yes (reconstructed),Characters in the description at creation
+n_words_description,Report,yes (reconstructed),Whitespace tokens in the description at creation
+has_code_block,Report,yes (reconstructed),"Description contains {code}, {noformat} or a fenced block"
+n_urls,Report,yes (reconstructed),Number of URLs in the description
+has_stacktrace,Report,yes (reconstructed),Description matches a Java/Python stack-trace pattern
+created_weekday,Time,yes,Weekday of created (UTC)
+created_hour,Time,yes,Hour of created (UTC; reporters' local time zones are not used)
+project_backlog,Context,yes (history < t),"Issues of the same project created before t and not resolved before t (any type, any resolution)"
+project_created_30d,Context,yes (history < t),"Issues created in the project in [t - 30 d, t)"
+project_prior_issues,Context,yes (history < t),Issues created in the project before t
+project_prior_resolved,Context,yes (history < t),Fixed-like issues of the project resolved before t
+project_prior_mean_log_hours,Context,yes (history < t),Mean log1p(resolution hours) of those issues
+reporter_prior_issues,Reporter,yes (history < t),Issues created by the same reporter in the instance before t
+reporter_prior_resolved,Reporter,yes (history < t),Fixed-like issues by the reporter resolved before t
+reporter_prior_mean_log_hours,Reporter,yes (history < t),Mean log1p(resolution hours) of those issues

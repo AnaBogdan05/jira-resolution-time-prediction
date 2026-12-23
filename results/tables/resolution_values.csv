@@ -1,0 +1,227 @@
+instance,resolution,count
+Apache,Fixed,634738
+Apache,<none>,181185
+Apache,Duplicate,42286
+Apache,Won't Fix,41175
+Apache,Not A Problem,24477
+Apache,Invalid,20470
+Apache,Cannot Reproduce,16095
+Apache,Done,14484
+Apache,Incomplete,10659
+Apache,Later,7191
+Apache,Implemented,6091
+Apache,Resolved,2904
+Apache,Not A Bug,2667
+Apache,Abandoned,2570
+Apache,Auto Closed,2319
+Apache,Won't Do,2319
+Apache,Information Provided,1855
+Apache,Workaround,508
+Apache,Works for Me,301
+Apache,Pending Closed,291
+Apache,Feedback Received,191
+Apache,Delivered,102
+Apache,Staged,33
+Apache,REMIND,15
+Hyperledger,Done,20848
+Hyperledger,<none>,2956
+Hyperledger,Won't Do,2203
+Hyperledger,Invalid,890
+Hyperledger,Duplicate,666
+Hyperledger,Invalid: Works as Expected,314
+Hyperledger,Invalid: Environment Issue,116
+Hyperledger,Deferred,61
+Hyperledger,Invalid: Test Error,58
+Hyperledger,Invalid: Not Supported,24
+Hyperledger,Cannot Reproduce,10
+IntelDAOS,Fixed,3834
+IntelDAOS,Done,3169
+IntelDAOS,<none>,1055
+IntelDAOS,Duplicate,570
+IntelDAOS,Won't Do,229
+IntelDAOS,Cannot Reproduce,204
+IntelDAOS,Not a Bug,133
+IntelDAOS,Won't Fix,121
+IntelDAOS,Fixed-Verified,116
+IntelDAOS,Low Priority,37
+IntelDAOS,Incomplete,6
+JFrog,Done,6695
+JFrog,<none>,5306
+JFrog,Deferred,2442
+JFrog,Duplicate,533
+JFrog,Not a Bug,432
+JFrog,Cannot Reproduce,113
+JFrog,Will not implement,14
+Jira,Fixed,76256
+Jira,<none>,57817
+Jira,Won't Fix,38318
+Jira,Duplicate,24715
+Jira,Timed out,15400
+Jira,Won't Do,12612
+Jira,Answered,11244
+Jira,Obsolete,10561
+Jira,Invalid,5293
+Jira,Support Request,4553
+Jira,Cannot Reproduce,3641
+Jira,Not a bug,3439
+Jira,Tracked Elsewhere,2795
+Jira,Handled by Support,2453
+Jira,Low Engagement,1733
+Jira,Done,1414
+Jira,Resolved Locally,997
+Jira,Incomplete,472
+Jira,Spam,279
+Jira,Unsolved Mysteries,248
+Jira,Incorrectly Filed,169
+Jira,Deployed,136
+JiraEcosystem,Fixed,19699
+JiraEcosystem,<none>,5324
+JiraEcosystem,Won't Fix,3954
+JiraEcosystem,Obsolete,3255
+JiraEcosystem,Done,2977
+JiraEcosystem,Duplicate,2363
+JiraEcosystem,Invalid,748
+JiraEcosystem,Cannot Reproduce,712
+JiraEcosystem,Not a bug,575
+JiraEcosystem,Answered,556
+JiraEcosystem,Won't Do,403
+JiraEcosystem,Tracked Elsewhere,374
+JiraEcosystem,Timed out,292
+JiraEcosystem,Canceled,154
+JiraEcosystem,Handled by Support,128
+JiraEcosystem,Incomplete,110
+JiraEcosystem,Roadmap Candidate,61
+JiraEcosystem,Unresolved,56
+JiraEcosystem,Resolved Locally,39
+JiraEcosystem,Rejected,31
+JiraEcosystem,Support Request,25
+JiraEcosystem,Declined,16
+JiraEcosystem,Sent to Forums,5
+JiraEcosystem,Sent to Docs,3
+JiraEcosystem,Known Error,2
+JiraEcosystem,Stop Dots,2
+JiraEcosystem,Deprioritized,2
+MariaDB,Fixed,16847
+MariaDB,<none>,8079
+MariaDB,Duplicate,1605
+MariaDB,Not a Bug,1602
+MariaDB,Won't Fix,929
+MariaDB,Incomplete,748
+MariaDB,Cannot Reproduce,593
+MariaDB,Done,418
+MariaDB,Won't Do,408
+Mindville,<none>,1518
+Mindville,Done,524
+Mindville,Answered,26
+Mindville,Duplicate,24
+Mindville,Won't Do,24
+Mindville,Declined,10
+Mindville,Cannot Reproduce,7
+Mindville,Canceled,1
+Mojang,Duplicate,192378
+Mojang,Invalid,91654
+Mojang,Incomplete,43873
+Mojang,Cannot Reproduce,23956
+Mojang,Fixed,20513
+Mojang,Awaiting Response,20235
+Mojang,<none>,14326
+Mojang,Works As Intended,12203
+Mojang,Won't Fix,1492
+Mojang,Done,189
+MongoDB,Fixed,76630
+MongoDB,<none>,14802
+MongoDB,Duplicate,10830
+MongoDB,Done,9404
+MongoDB,Won't Fix,8981
+MongoDB,Works as Designed,5890
+MongoDB,Gone away,4904
+MongoDB,Won't Do,2029
+MongoDB,Incomplete,1674
+MongoDB,Cannot Reproduce,1348
+MongoDB,Community Answered,426
+MongoDB,Declined,254
+Qt,Done,65397
+Qt,<none>,27716
+Qt,Out of scope,13137
+Qt,Invalid,11786
+Qt,Duplicate,9703
+Qt,Cannot Reproduce,6309
+Qt,Incomplete,6200
+Qt,Fixed,4781
+Qt,Won't Do,2996
+Qt,Moved,550
+Qt,Won't Fix,4
+RedHat,Done,245648
+RedHat,<none>,39490
+RedHat,Out of Date,19092
+RedHat,Rejected,13654
+RedHat,Duplicate Issue,10556
+RedHat,Won't Fix,8212
+RedHat,Won't Do,4898
+RedHat,Cannot Reproduce,4629
+RedHat,Explained,1965
+RedHat,Deferred,1652
+RedHat,Partially Completed,684
+RedHat,Incomplete Description,674
+RedHat,Migrated to another ITS,662
+RedHat,Not a Bug,350
+RedHat,Duplicate,269
+RedHat,Fixed,209
+RedHat,Obsolete,151
+RedHat,Resolved at Apache,131
+RedHat,Upstream,20
+RedHat,Current Release,19
+RedHat,Incomplete,12
+RedHat,Next Release,9
+RedHat,BugzillaOrphan,6
+RedHat,Errata,3
+RedHat,Invalid Ticket,3
+RedHat,EOL,2
+Sakai,Fixed,31557
+Sakai,<none>,5978
+Sakai,Won't Fix,4914
+Sakai,Duplicate,2518
+Sakai,Non-Issue,2260
+Sakai,Incorporated,1449
+Sakai,Cannot Reproduce,1180
+Sakai,Incomplete,478
+Sakai,No Resources,160
+Sakai,Done,38
+Sakai,Won't Do,18
+SecondLife,Fixed,972
+SecondLife,<none>,234
+SecondLife,Released,168
+SecondLife,Incomplete,167
+SecondLife,Won't Finish,161
+SecondLife,Duplicate,84
+SecondLife,Not Applicable,56
+SecondLife,Accepted,9
+SecondLife,Expected Behavior,9
+SecondLife,Triaged,2
+SecondLife,Cannot Reproduce,2
+SecondLife,Done,2
+SecondLife,Unactionable,1
+Sonatype,Fixed,63704
+Sonatype,Duplicate,7269
+Sonatype,<none>,5647
+Sonatype,Automatically Closed,4743
+Sonatype,Won't Fix,2364
+Sonatype,Incomplete,981
+Sonatype,Not A Bug,709
+Sonatype,Done,523
+Sonatype,Won't Do,476
+Sonatype,Out of scope,408
+Sonatype,Cannot Reproduce,351
+Sonatype,Parked,109
+Spring,Complete,25008
+Spring,Fixed,20910
+Spring,<none>,7592
+Spring,Won't Fix,6247
+Spring,Duplicate,2737
+Spring,Invalid,2222
+Spring,Works as Designed,1928
+Spring,Cannot Reproduce,1375
+Spring,Won't Do,366
+Spring,Deferred,324
+Spring,Incomplete,293
+Spring,Done,154

@@ -1,0 +1,31 @@
+\begin{tabular}{l>{\raggedright\arraybackslash}p{1.3cm}>{\raggedright\arraybackslash}p{2.4cm}>{\raggedright\arraybackslash}p{7.4cm}}
+\toprule
+Feature & Group & At creation? & Definition \\
+\midrule
+priority\_ord & Triage & yes (reconstructed) & Priority at creation (reconstructed), harmonised to 1 = Blocker ... 5 = Trivial; NaN if unset or "Not Evaluated" \\
+priority\_unset & Triage & yes (reconstructed) & 1 if priority at creation has no information \\
+priority\_is\_default & Triage & yes (reconstructed) & 1 if priority at creation equals the instance's create-screen default ("Major", or "Major - P3" for MongoDB, "Not Evaluated" for Qt) \\
+type\_code & Triage & yes (reconstructed) & Issue type at creation, mapped to the dataset authors' thematic code (Bug Report, Task, ...). Constant in the Bug-only scope \\
+n\_components & R & yes (reconstructed) & Number of components at creation \\
+n\_labels & R & yes (reconstructed) & Number of labels at creation \\
+n\_affects\_versions & R & yes (reconstructed) & Number of "affects versions" at creation \\
+has\_assignee & R & yes (reconstructed) & 1 if an assignee was set at creation \\
+has\_environment & Report & yes (reconstructed) & 1 if the environment field is non-empty at creation \\
+len\_summary & Report & yes (reconstructed) & Characters in the summary at creation \\
+len\_description & Report & yes (reconstructed) & Characters in the description at creation \\
+n\_words\_description & Report & yes (reconstructed) & Whitespace tokens in the description at creation \\
+has\_code\_block & Report & yes (reconstructed) & Description contains \{code\}, \{noformat\} or a fenced block \\
+n\_urls & Report & yes (reconstructed) & Number of URLs in the description \\
+has\_stacktrace & Report & yes (reconstructed) & Description matches a Java/Python stack-trace pattern \\
+created\_weekday & Time & yes & Weekday of created (UTC) \\
+created\_hour & Time & yes & Hour of created (UTC; reporters' local time zones are not used) \\
+project\_backlog & Context & yes (history < t) & Issues of the same project created before t and not resolved before t (any type, any resolution) \\
+project\_created\_30d & Context & yes (history < t) & Issues created in the project in [t - 30 d, t) \\
+project\_prior\_issues & Context & yes (history < t) & Issues created in the project before t \\
+project\_prior\_resolved & Context & yes (history < t) & Fixed-like issues of the project resolved before t \\
+project\_prior\_mean\_log\_hours & Context & yes (history < t) & Mean log1p(resolution hours) of those issues \\
+reporter\_prior\_issues & Reporter & yes (history < t) & Issues created by the same reporter in the instance before t \\
+reporter\_prior\_resolved & Reporter & yes (history < t) & Fixed-like issues by the reporter resolved before t \\
+reporter\_prior\_mean\_log\_hours & Reporter & yes (history < t) & Mean log1p(resolution hours) of those issues \\
+\bottomrule
+\end{tabular}

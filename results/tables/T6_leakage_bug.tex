@@ -1,0 +1,22 @@
+\begin{table}
+\caption{Leakage experiment: scores with creation-time, stored and stored+process metadata (mean over organizations); inflation relative to creation-time values with 95\% paired bootstrap CI.}
+\label{tab:T6_leakage_bug}
+\begin{tabular}{lllrrrrrrr}
+\toprule
+Classes & Model & Metadata values & Macro-F1 & QWK & Inflation Macro-F1 & CI low & CI high & Inflation QWK & Orgs inflated \\
+\midrule
+fixed & LightGBM & creation & 0.323 & 0.256 & 0.000 & 0.000 & 0.000 & 0.000 & 0 \\
+fixed & LightGBM & stored & 0.330 & 0.298 & 0.007 & 0.002 & 0.012 & 0.042 & 4 \\
+fixed & LightGBM & stored+process & 0.436 & 0.467 & 0.113 & 0.105 & 0.121 & 0.210 & 7 \\
+fixed & LogReg & creation & 0.316 & 0.255 & 0.000 & 0.000 & 0.000 & 0.000 & 0 \\
+fixed & LogReg & stored & 0.325 & 0.285 & 0.009 & 0.004 & 0.014 & 0.030 & 4 \\
+fixed & LogReg & stored+process & 0.389 & 0.451 & 0.073 & 0.066 & 0.080 & 0.196 & 7 \\
+quartile & LightGBM & creation & 0.317 & 0.246 & 0.000 & 0.000 & 0.000 & 0.000 & 0 \\
+quartile & LightGBM & stored & 0.330 & 0.285 & 0.013 & 0.008 & 0.019 & 0.040 & 6 \\
+quartile & LightGBM & stored+process & 0.434 & 0.470 & 0.117 & 0.110 & 0.124 & 0.224 & 7 \\
+quartile & LogReg & creation & 0.315 & 0.253 & 0.000 & 0.000 & 0.000 & 0.000 & 0 \\
+quartile & LogReg & stored & 0.324 & 0.279 & 0.009 & 0.004 & 0.014 & 0.026 & 5 \\
+quartile & LogReg & stored+process & 0.384 & 0.450 & 0.069 & 0.062 & 0.076 & 0.197 & 7 \\
+\bottomrule
+\end{tabular}
+\end{table}

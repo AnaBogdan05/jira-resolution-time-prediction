@@ -1,0 +1,26 @@
+\begin{table}
+\caption{Flagging the slowest and fastest bugs (within organization, Bug-only, quartile classes): precision and recall of the Long and Immediate classes, share of bugs flagged Long that take longer than the median, and share of predictions confusing the two extreme classes.}
+\label{tab:T3c_long_class}
+\begin{tabular}{llrrrrrrr}
+\toprule
+Model & Organization & Long share & Long precision & Long recall & Immediate precision & Immediate recall & Flagged Long above median & Extreme confusions \\
+\midrule
+LogReg Meta+TF-IDF & Apache & 0.326 & 0.482 & 0.563 & 0.309 & 0.299 & 0.797 & 0.025 \\
+LogReg Meta+TF-IDF & JiraEcosystem & 0.282 & 0.361 & 0.674 & 0.436 & 0.386 & 0.596 & 0.165 \\
+LogReg Meta+TF-IDF & MariaDB & 0.247 & 0.347 & 0.393 & 0.483 & 0.590 & 0.615 & 0.085 \\
+LogReg Meta+TF-IDF & MongoDB & 0.279 & 0.397 & 0.267 & 0.306 & 0.401 & 0.679 & 0.061 \\
+LogReg Meta+TF-IDF & Qt & 0.206 & 0.271 & 0.373 & 0.375 & 0.399 & 0.543 & 0.096 \\
+LogReg Meta+TF-IDF & Sakai & 0.226 & 0.358 & 0.426 & 0.204 & 0.708 & 0.692 & 0.048 \\
+LogReg Meta+TF-IDF & Spring & 0.213 & 0.298 & 0.607 & 0.454 & 0.527 & 0.582 & 0.094 \\
+Project median & Apache & 0.326 & 0.423 & 0.031 & 0.667 & 0.003 & 0.760 & 0.001 \\
+Project median & JiraEcosystem & 0.282 & 0.364 & 0.155 & 0.538 & 0.025 & 0.674 & 0.017 \\
+Project median & MariaDB & 0.247 & 0.000 & 0.000 & 0.214 & 0.011 & 0.000 & 0.004 \\
+Project median & MongoDB & 0.279 & 0.667 & 0.001 & 0.000 & 0.000 & 0.667 & 0.000 \\
+Project median & Qt & 0.206 & 0.165 & 0.061 & 0.000 & 0.000 & 0.409 & 0.023 \\
+Project median & Sakai & 0.226 & 0.000 & 0.000 & 0.360 & 0.020 & 0.000 & 0.003 \\
+Project median & Spring & 0.213 & 0.244 & 0.026 & 0.077 & 0.001 & 0.512 & 0.006 \\
+LogReg Meta+TF-IDF & Mean & 0.254 & 0.359 & 0.472 & 0.367 & 0.473 & 0.643 & 0.082 \\
+Project median & Mean & 0.254 & 0.266 & 0.039 & 0.265 & 0.009 & 0.432 & 0.008 \\
+\bottomrule
+\end{tabular}
+\end{table}

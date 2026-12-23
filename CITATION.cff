@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper (and the Public Jira Dataset it builds on)."
+title: "Cross-Organizational Prediction of Issue Resolution Time in Jira: code and results"
+type: software
+license: MIT
+authors:
+  - given-names: Nicoleta-Daniela
+    family-names: Ignat
+    affiliation: "Faculty of Entrepreneurship, Business Engineering and Management, National University of Science and Technology POLITEHNICA Bucharest"
+    orcid: "https://orcid.org/0000-0002-5261-7542"
+  - given-names: Ana-Maria-Iulia
+    family-names: Bogdan
+    affiliation: "Faculty of Automatic Control and Computer Science, National University of Science and Technology POLITEHNICA Bucharest"
+    orcid: "https://orcid.org/0009-0003-8413-6529"
+  - given-names: Stefan-Paul
+    family-names: Buracu
+    affiliation: "Faculty of Automatic Control and Computer Science, National University of Science and Technology POLITEHNICA Bucharest"
+  - given-names: Raluca
+    family-names: Movileanu
+    affiliation: "Faculty of Automatic Control and Computer Science, National University of Science and Technology POLITEHNICA Bucharest"
+  - given-names: Dalya
+    family-names: Tobescu
+    affiliation: "Faculty of Automatic Control and Computer Science, National University of Science and Technology POLITEHNICA Bucharest"
+  - given-names: Diana-Larisa
+    family-names: Pavel
+    affiliation: "Faculty of Automatic Control and Computer Science, National University of Science and Technology POLITEHNICA Bucharest"
+    orcid: "https://orcid.org/0009-0009-7829-6001"
+references:
+  - type: conference-paper
+    title: "An Alternative Issue Tracking Dataset of Public Jira Repositories"
+    authors:
+      - family-names: Montgomery
+        given-names: Lloyd
+      - family-names: Lüders
+        given-names: Clara
+      - family-names: Maalej
+        given-names: Walid
+    year: 2022
+    doi: "10.1145/3524842.3528486"

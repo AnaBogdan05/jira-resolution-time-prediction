@@ -1,0 +1,18 @@
+\begin{table}
+\caption{Learning curve (Bug-only, fixed classes, metadata only): macro-F1 of the cross-organization model (others only), of local models trained on the target's 500 most recent or all training issues, and of a model trained on the other organizations plus all local issues; Issues to match = smallest number of local issues for which local logistic regression matches the others-only model.}
+\label{tab:T7_learning_curve}
+\begin{tabular}{lrrrrrr}
+\toprule
+Organization & Others only & LogReg, 500 & LogReg, all & LightGBM, all & Others + all local & Issues to match \\
+\midrule
+Apache & 0.336 & 0.335 & 0.377 & 0.358 & 0.356 & 1000 \\
+JiraEcosystem & 0.320 & 0.309 & 0.285 & 0.279 & 0.319 & 2500 \\
+MariaDB & 0.297 & 0.371 & 0.355 & 0.333 & 0.350 & 100 \\
+MongoDB & 0.323 & 0.286 & 0.319 & 0.321 & 0.344 & 2500 \\
+Qt & 0.213 & 0.259 & 0.288 & 0.268 & 0.219 & 100 \\
+Sakai & 0.332 & 0.317 & 0.277 & 0.347 & 0.270 & 250 \\
+Spring & 0.292 & 0.306 & 0.314 & 0.340 & 0.312 & 500 \\
+Mean & 0.302 & 0.312 & 0.316 & 0.321 & 0.310 &  \\
+\bottomrule
+\end{tabular}
+\end{table}

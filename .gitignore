@@ -1,0 +1,41 @@
+# Python
+.venv/
+.pylibs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data: not redistributed, rebuilt by `make data`
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# Run logs with machine-specific paths (the run history is in results/logs/cluster_runs.md)
+results/logs/*.log
+results/logs/slurm-*.out
+
+# Smoke tests and per-condition checkpoints of the LLM runs (the merged results are in results/predictions)
+results/**/*_quick.*
+results/llm_partial/
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+# Local-only material: the manuscript is not published in this repository
+paper/
+cluster/sync.local
+*.zip
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store

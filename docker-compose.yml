@@ -1,0 +1,13 @@
+# Local MongoDB used only to restore the Public Jira Dataset dump.
+# WiredTiger cache is capped so the stack fits on a 8-16 GB laptop.
+services:
+  mongo:
+    image: mongo:7
+    container_name: jira-mongo
+    command: ["--wiredTigerCacheSizeGB", "1.5"]
+    ports: ["27017:27017"]
+    volumes:
+      - mongo-data:/data/db
+      - ./data/raw:/dump:ro
+volumes:
+  mongo-data:

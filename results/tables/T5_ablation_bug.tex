@@ -1,0 +1,24 @@
+\begin{table}
+\caption{Ablation (LightGBM, Meta, within-organization, bug): mean over instances when one group is removed.}
+\label{tab:T5_ablation_bug}
+\begin{tabular}{llrrrr}
+\toprule
+Classes & Group removed & Macro-F1 & Change in Macro-F1 & QWK & Change in QWK \\
+\midrule
+fixed & Reporter history & 0.300 & -0.023 & 0.193 & -0.063 \\
+fixed & Report & 0.312 & -0.011 & 0.231 & -0.025 \\
+fixed & Reconstructed fields and assignee & 0.316 & -0.008 & 0.237 & -0.019 \\
+fixed & Triage & 0.319 & -0.005 & 0.248 & -0.008 \\
+fixed & Time & 0.319 & -0.005 & 0.246 & -0.010 \\
+fixed & none (full metadata model) & 0.323 & 0.000 & 0.256 & 0.000 \\
+fixed & Project history & 0.323 & 0.000 & 0.251 & -0.005 \\
+quartile & Reporter history & 0.293 & -0.024 & 0.189 & -0.057 \\
+quartile & Time & 0.311 & -0.006 & 0.244 & -0.002 \\
+quartile & Reconstructed fields and assignee & 0.314 & -0.003 & 0.244 & -0.001 \\
+quartile & Report & 0.316 & -0.001 & 0.229 & -0.017 \\
+quartile & none (full metadata model) & 0.317 & 0.000 & 0.246 & 0.000 \\
+quartile & Triage & 0.318 & 0.001 & 0.246 & 0.000 \\
+quartile & Project history & 0.325 & 0.008 & 0.252 & 0.007 \\
+\bottomrule
+\end{tabular}
+\end{table}
