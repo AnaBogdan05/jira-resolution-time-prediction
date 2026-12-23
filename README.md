@@ -76,7 +76,7 @@ See `CITATION.cff`. Please also cite the dataset paper above.
 
 ## Authors
 
-Ana-Maria-Iulia Bogdan, Stefan-Paul Buracu, Raluca Movileanu, Dalya Tobescu and Diana-Larisa Pavel (Faculty of Automatic Control and Computer Science), and Nicoleta-Daniela Ignat (Faculty of Entrepreneurship, Business Engineering and Management), National University of Science and Technology POLITEHNICA Bucharest.
+Nicoleta-Daniela Ignat (Faculty of Entrepreneurship, Business Engineering and Management), and Ana-Maria-Iulia Bogdan, Stefan-Paul Buracu, Raluca Movileanu, Dalya-Alexandra Tobescu and Diana-Larisa Pavel (Faculty of Automatic Control and Computer Science), National University of Science and Technology POLITEHNICA Bucharest.
 
 ## License
 
